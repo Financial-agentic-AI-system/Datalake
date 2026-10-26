@@ -3,6 +3,72 @@
     "period": "quarterly",
     "reports": [
         {
+            "fiscalDateEnding": "2026-09-30",
+            "reportedCurrency": "USD",
+            "operatingCashflow": "32786000000",
+            "paymentsForOperatingActivities": "None",
+            "proceedsFromOperatingActivities": "None",
+            "changeInOperatingLiabilities": "None",
+            "changeInOperatingAssets": "None",
+            "depreciationDepletionAndAmortization": "7154000000",
+            "capitalExpenditures": "33942000000",
+            "changeInReceivables": "None",
+            "changeInInventory": "None",
+            "profitLoss": "None",
+            "cashflowFromInvestment": "-30978000000",
+            "cashflowFromFinancing": "-6733000000",
+            "proceedsFromRepaymentsOfShortTermDebt": "None",
+            "paymentsForRepurchaseOfCommonStock": "None",
+            "paymentsForRepurchaseOfEquity": "None",
+            "paymentsForRepurchaseOfPreferredStock": "None",
+            "dividendPayout": "1361000000",
+            "dividendPayoutCommonStock": "1361000000",
+            "dividendPayoutPreferredStock": "None",
+            "proceedsFromIssuanceOfCommonStock": "None",
+            "proceedsFromIssuanceOfLongTermDebtAndCapitalSecuritiesNet": "None",
+            "proceedsFromIssuanceOfPreferredStock": "None",
+            "proceedsFromRepurchaseOfEquity": "None",
+            "proceedsFromSaleOfTreasuryStock": "None",
+            "stockBasedCompensation": "7363000000",
+            "changeInCashAndCashEquivalents": "None",
+            "changeInExchangeRate": "None",
+            "netIncome": "9860000000",
+            "reportedDate": "2026-10-21"
+        },
+        {
+            "fiscalDateEnding": "2026-06-30",
+            "reportedCurrency": "USD",
+            "operatingCashflow": "31862000000",
+            "paymentsForOperatingActivities": "None",
+            "proceedsFromOperatingActivities": "None",
+            "changeInOperatingLiabilities": "None",
+            "changeInOperatingAssets": "None",
+            "depreciationDepletionAndAmortization": "6356000000",
+            "capitalExpenditures": "30116000000",
+            "changeInReceivables": "None",
+            "changeInInventory": "None",
+            "profitLoss": "None",
+            "cashflowFromInvestment": "-49653000000",
+            "cashflowFromFinancing": "15967000000",
+            "proceedsFromRepaymentsOfShortTermDebt": "None",
+            "paymentsForRepurchaseOfCommonStock": "None",
+            "paymentsForRepurchaseOfEquity": "None",
+            "paymentsForRepurchaseOfPreferredStock": "None",
+            "dividendPayout": "1353000000",
+            "dividendPayoutCommonStock": "1353000000",
+            "dividendPayoutPreferredStock": "None",
+            "proceedsFromIssuanceOfCommonStock": "None",
+            "proceedsFromIssuanceOfLongTermDebtAndCapitalSecuritiesNet": "None",
+            "proceedsFromIssuanceOfPreferredStock": "None",
+            "proceedsFromRepurchaseOfEquity": "0",
+            "proceedsFromSaleOfTreasuryStock": "None",
+            "stockBasedCompensation": "7658000000",
+            "changeInCashAndCashEquivalents": "None",
+            "changeInExchangeRate": "None",
+            "netIncome": "15848000000",
+            "reportedDate": "2026-07-29"
+        },
+        {
             "fiscalDateEnding": "2026-03-31",
             "reportedCurrency": "USD",
             "operatingCashflow": "32226000000",
@@ -32,7 +98,8 @@
             "stockBasedCompensation": "6032000000",
             "changeInCashAndCashEquivalents": "None",
             "changeInExchangeRate": "None",
-            "netIncome": "26773000000"
+            "netIncome": "26773000000",
+            "reportedDate": "2026-04-29"
         },
         {
             "fiscalDateEnding": "2025-12-31",
@@ -59,12 +126,13 @@
             "proceedsFromIssuanceOfCommonStock": "None",
             "proceedsFromIssuanceOfLongTermDebtAndCapitalSecuritiesNet": "None",
             "proceedsFromIssuanceOfPreferredStock": "None",
-            "proceedsFromRepurchaseOfEquity": "26248000000",
+            "proceedsFromRepurchaseOfEquity": "-4272000000",
             "proceedsFromSaleOfTreasuryStock": "None",
             "stockBasedCompensation": "5890000000",
             "changeInCashAndCashEquivalents": "None",
             "changeInExchangeRate": "None",
-            "netIncome": "22768000000"
+            "netIncome": "22768000000",
+            "reportedDate": "2026-01-28"
         },
         {
             "fiscalDateEnding": "2025-09-30",
@@ -96,7 +164,8 @@
             "stockBasedCompensation": "5556000000",
             "changeInCashAndCashEquivalents": "None",
             "changeInExchangeRate": "None",
-            "netIncome": "2709000000"
+            "netIncome": "2709000000",
+            "reportedDate": "2025-10-29"
         },
         {
             "fiscalDateEnding": "2025-06-30",
@@ -128,7 +197,8 @@
             "stockBasedCompensation": "4834000000",
             "changeInCashAndCashEquivalents": "None",
             "changeInExchangeRate": "None",
-            "netIncome": "18337000000"
+            "netIncome": "18337000000",
+            "reportedDate": "2025-07-30"
         },
         {
             "fiscalDateEnding": "2025-03-31",
@@ -160,7 +230,8 @@
             "stockBasedCompensation": "4147000000",
             "changeInCashAndCashEquivalents": "None",
             "changeInExchangeRate": "None",
-            "netIncome": "16644000000"
+            "netIncome": "16644000000",
+            "reportedDate": "2025-04-30"
         },
         {
             "fiscalDateEnding": "2024-12-31",
@@ -192,7 +263,8 @@
             "stockBasedCompensation": "4262000000",
             "changeInCashAndCashEquivalents": "None",
             "changeInExchangeRate": "None",
-            "netIncome": "20838000000"
+            "netIncome": "20838000000",
+            "reportedDate": "2025-01-29"
         },
         {
             "fiscalDateEnding": "2024-09-30",
@@ -224,7 +296,8 @@
             "stockBasedCompensation": "4250000000",
             "changeInCashAndCashEquivalents": "None",
             "changeInExchangeRate": "None",
-            "netIncome": "15688000000"
+            "netIncome": "15688000000",
+            "reportedDate": "2024-10-30"
         },
         {
             "fiscalDateEnding": "2024-06-30",
@@ -256,7 +329,8 @@
             "stockBasedCompensation": "4616000000",
             "changeInCashAndCashEquivalents": "None",
             "changeInExchangeRate": "None",
-            "netIncome": "13465000000"
+            "netIncome": "13465000000",
+            "reportedDate": "2024-07-31"
         },
         {
             "fiscalDateEnding": "2024-03-31",
@@ -288,7 +362,8 @@
             "stockBasedCompensation": "3562000000",
             "changeInCashAndCashEquivalents": "None",
             "changeInExchangeRate": "None",
-            "netIncome": "12369000000"
+            "netIncome": "12369000000",
+            "reportedDate": "2024-04-24"
         },
         {
             "fiscalDateEnding": "2023-12-31",
@@ -320,7 +395,8 @@
             "stockBasedCompensation": "3424000000",
             "changeInCashAndCashEquivalents": "None",
             "changeInExchangeRate": "None",
-            "netIncome": "14017000000"
+            "netIncome": "14017000000",
+            "reportedDate": "2024-02-01"
         },
         {
             "fiscalDateEnding": "2023-09-30",
@@ -352,7 +428,8 @@
             "stockBasedCompensation": "3492000000",
             "changeInCashAndCashEquivalents": "None",
             "changeInExchangeRate": "None",
-            "netIncome": "11583000000"
+            "netIncome": "11583000000",
+            "reportedDate": "2023-10-25"
         },
         {
             "fiscalDateEnding": "2023-06-30",
@@ -384,7 +461,8 @@
             "stockBasedCompensation": "4060000000",
             "changeInCashAndCashEquivalents": "17398000000",
             "changeInExchangeRate": "None",
-            "netIncome": "7788000000"
+            "netIncome": "7788000000",
+            "reportedDate": "2023-07-26"
         },
         {
             "fiscalDateEnding": "2023-03-31",
@@ -416,7 +494,8 @@
             "stockBasedCompensation": "3051000000",
             "changeInCashAndCashEquivalents": "-3261000000",
             "changeInExchangeRate": "None",
-            "netIncome": "5709000000"
+            "netIncome": "5709000000",
+            "reportedDate": "2023-04-26"
         },
         {
             "fiscalDateEnding": "2022-12-31",
@@ -448,7 +527,8 @@
             "stockBasedCompensation": "3008000000",
             "changeInCashAndCashEquivalents": "-80000000",
             "changeInExchangeRate": "None",
-            "netIncome": "4652000000"
+            "netIncome": "4652000000",
+            "reportedDate": "2023-02-01"
         },
         {
             "fiscalDateEnding": "2022-09-30",
@@ -480,7 +560,8 @@
             "stockBasedCompensation": "3134000000",
             "changeInCashAndCashEquivalents": "2138000000",
             "changeInExchangeRate": "None",
-            "netIncome": "4395000000"
+            "netIncome": "4395000000",
+            "reportedDate": "2022-10-26"
         },
         {
             "fiscalDateEnding": "2022-06-30",
@@ -512,7 +593,8 @@
             "stockBasedCompensation": "3351000000",
             "changeInCashAndCashEquivalents": "-1326000000",
             "changeInExchangeRate": "None",
-            "netIncome": "6687000000"
+            "netIncome": "6687000000",
+            "reportedDate": "2022-07-27"
         },
         {
             "fiscalDateEnding": "2022-03-31",
@@ -544,7 +626,8 @@
             "stockBasedCompensation": "2498000000",
             "changeInCashAndCashEquivalents": "-1363000000",
             "changeInExchangeRate": "None",
-            "netIncome": "7465000000"
+            "netIncome": "7465000000",
+            "reportedDate": "2022-04-27"
         },
         {
             "fiscalDateEnding": "2021-12-31",
@@ -576,7 +659,8 @@
             "stockBasedCompensation": "2406000000",
             "changeInCashAndCashEquivalents": "2191000000",
             "changeInExchangeRate": "None",
-            "netIncome": "10285000000"
+            "netIncome": "10285000000",
+            "reportedDate": "2022-02-02"
         },
         {
             "fiscalDateEnding": "2021-09-30",
@@ -608,7 +692,8 @@
             "stockBasedCompensation": "2379000000",
             "changeInCashAndCashEquivalents": "-1492000000",
             "changeInExchangeRate": "None",
-            "netIncome": "9194000000"
+            "netIncome": "9194000000",
+            "reportedDate": "2021-10-25"
         },
         {
             "fiscalDateEnding": "2021-06-30",
@@ -618,7 +703,7 @@
             "proceedsFromOperatingActivities": "None",
             "changeInOperatingLiabilities": "None",
             "changeInOperatingAssets": "None",
-            "depreciationDepletionAndAmortization": "1985000000",
+            "depreciationDepletionAndAmortization": "1964000000",
             "capitalExpenditures": "4612000000",
             "changeInReceivables": "-1366000000",
             "changeInInventory": "-642000000",
@@ -640,7 +725,8 @@
             "stockBasedCompensation": "2548000000",
             "changeInCashAndCashEquivalents": "-3497000000",
             "changeInExchangeRate": "None",
-            "netIncome": "10394000000"
+            "netIncome": "10394000000",
+            "reportedDate": "2021-07-28"
         },
         {
             "fiscalDateEnding": "2021-03-31",
@@ -672,7 +758,8 @@
             "stockBasedCompensation": "1830000000",
             "changeInCashAndCashEquivalents": "2183000000",
             "changeInExchangeRate": "None",
-            "netIncome": "9497000000"
+            "netIncome": "9497000000",
+            "reportedDate": "2021-04-28"
         },
         {
             "fiscalDateEnding": "2020-12-31",
@@ -704,7 +791,8 @@
             "stockBasedCompensation": "1784000000",
             "changeInCashAndCashEquivalents": "5660000000",
             "changeInExchangeRate": "None",
-            "netIncome": "11219000000"
+            "netIncome": "11219000000",
+            "reportedDate": "2021-01-27"
         },
         {
             "fiscalDateEnding": "2020-09-30",
@@ -736,7 +824,8 @@
             "stockBasedCompensation": "1722000000",
             "changeInCashAndCashEquivalents": "-9681000000",
             "changeInExchangeRate": "None",
-            "netIncome": "7846000000"
+            "netIncome": "7846000000",
+            "reportedDate": "2020-10-29"
         },
         {
             "fiscalDateEnding": "2020-06-30",
@@ -768,7 +857,8 @@
             "stockBasedCompensation": "1695000000",
             "changeInCashAndCashEquivalents": "-2453000000",
             "changeInExchangeRate": "None",
-            "netIncome": "5178000000"
+            "netIncome": "5178000000",
+            "reportedDate": "2020-07-30"
         },
         {
             "fiscalDateEnding": "2020-03-31",
@@ -800,7 +890,8 @@
             "stockBasedCompensation": "1335000000",
             "changeInCashAndCashEquivalents": "4870000000",
             "changeInExchangeRate": "None",
-            "netIncome": "4902000000"
+            "netIncome": "4902000000",
+            "reportedDate": "2020-04-29"
         },
         {
             "fiscalDateEnding": "2019-12-31",
@@ -832,7 +923,8 @@
             "stockBasedCompensation": "1273000000",
             "changeInCashAndCashEquivalents": "3021000000",
             "changeInExchangeRate": "None",
-            "netIncome": "7349000000"
+            "netIncome": "7349000000",
+            "reportedDate": "2020-01-29"
         },
         {
             "fiscalDateEnding": "2019-09-30",
@@ -864,7 +956,8 @@
             "stockBasedCompensation": "1249000000",
             "changeInCashAndCashEquivalents": "2238000000",
             "changeInExchangeRate": "None",
-            "netIncome": "6091000000"
+            "netIncome": "6091000000",
+            "reportedDate": "2019-10-30"
         },
         {
             "fiscalDateEnding": "2019-06-30",
@@ -896,7 +989,8 @@
             "stockBasedCompensation": "1303000000",
             "changeInCashAndCashEquivalents": "2775000000",
             "changeInExchangeRate": "None",
-            "netIncome": "2616000000"
+            "netIncome": "2616000000",
+            "reportedDate": "2019-07-24"
         },
         {
             "fiscalDateEnding": "2019-03-31",
@@ -928,7 +1022,8 @@
             "stockBasedCompensation": "1010000000",
             "changeInCashAndCashEquivalents": "1117000000",
             "changeInExchangeRate": "None",
-            "netIncome": "2429000000"
+            "netIncome": "2429000000",
+            "reportedDate": "2019-04-24"
         },
         {
             "fiscalDateEnding": "2018-12-31",
@@ -960,7 +1055,8 @@
             "stockBasedCompensation": "971000000",
             "changeInCashAndCashEquivalents": "392000000",
             "changeInExchangeRate": "None",
-            "netIncome": "6882000000"
+            "netIncome": "6882000000",
+            "reportedDate": "2019-01-30"
         },
         {
             "fiscalDateEnding": "2018-09-30",
@@ -992,7 +1088,8 @@
             "stockBasedCompensation": "1040000000",
             "changeInCashAndCashEquivalents": "-1906000000",
             "changeInExchangeRate": "None",
-            "netIncome": "5137000000"
+            "netIncome": "5137000000",
+            "reportedDate": "2018-10-30"
         },
         {
             "fiscalDateEnding": "2018-06-30",
@@ -1024,7 +1121,8 @@
             "stockBasedCompensation": "1186000000",
             "changeInCashAndCashEquivalents": "-357000000",
             "changeInExchangeRate": "None",
-            "netIncome": "5106000000"
+            "netIncome": "5106000000",
+            "reportedDate": "2018-07-25"
         },
         {
             "fiscalDateEnding": "2018-03-31",
@@ -1056,7 +1154,8 @@
             "stockBasedCompensation": "955000000",
             "changeInCashAndCashEquivalents": "3970000000",
             "changeInExchangeRate": "None",
-            "netIncome": "4988000000"
+            "netIncome": "4988000000",
+            "reportedDate": "2018-04-25"
         },
         {
             "fiscalDateEnding": "2017-12-31",
@@ -1088,7 +1187,8 @@
             "stockBasedCompensation": "814000000",
             "changeInCashAndCashEquivalents": "878000000",
             "changeInExchangeRate": "43000000",
-            "netIncome": "4268000000"
+            "netIncome": "4268000000",
+            "reportedDate": "2018-01-31"
         },
         {
             "fiscalDateEnding": "2017-09-30",
@@ -1120,7 +1220,8 @@
             "stockBasedCompensation": "1010000000",
             "changeInCashAndCashEquivalents": "949000000",
             "changeInExchangeRate": "67000000",
-            "netIncome": "4707000000"
+            "netIncome": "4707000000",
+            "reportedDate": "2017-11-01"
         },
         {
             "fiscalDateEnding": "2017-06-30",
@@ -1152,7 +1253,8 @@
             "stockBasedCompensation": "1032000000",
             "changeInCashAndCashEquivalents": "-852000000",
             "changeInExchangeRate": "97000000",
-            "netIncome": "3894000000"
+            "netIncome": "3894000000",
+            "reportedDate": "2017-07-26"
         },
         {
             "fiscalDateEnding": "2017-03-31",
@@ -1184,7 +1286,8 @@
             "stockBasedCompensation": "867000000",
             "changeInCashAndCashEquivalents": "-1799000000",
             "changeInExchangeRate": "26000000",
-            "netIncome": "3064000000"
+            "netIncome": "3064000000",
+            "reportedDate": "2017-05-03"
         },
         {
             "fiscalDateEnding": "2016-12-31",
@@ -1216,7 +1319,8 @@
             "stockBasedCompensation": "831000000",
             "changeInCashAndCashEquivalents": "2865000000",
             "changeInExchangeRate": "-94000000",
-            "netIncome": "3568000000"
+            "netIncome": "3568000000",
+            "reportedDate": "2017-02-01"
         },
         {
             "fiscalDateEnding": "2016-09-30",
@@ -1248,7 +1352,8 @@
             "stockBasedCompensation": "819000000",
             "changeInCashAndCashEquivalents": "930000000",
             "changeInExchangeRate": "19000000",
-            "netIncome": "2379000000"
+            "netIncome": "2379000000",
+            "reportedDate": "2016-11-02"
         },
         {
             "fiscalDateEnding": "2016-06-30",
@@ -1280,7 +1385,8 @@
             "stockBasedCompensation": "805000000",
             "changeInCashAndCashEquivalents": "-1348000000",
             "changeInExchangeRate": "-46000000",
-            "netIncome": "2055000000"
+            "netIncome": "2055000000",
+            "reportedDate": "2016-07-27"
         },
         {
             "fiscalDateEnding": "2016-03-31",
@@ -1312,7 +1418,8 @@
             "stockBasedCompensation": "747000000",
             "changeInCashAndCashEquivalents": "1549000000",
             "changeInExchangeRate": "58000000",
-            "netIncome": "1510000000"
+            "netIncome": "1510000000",
+            "reportedDate": "2016-04-27"
         },
         {
             "fiscalDateEnding": "2015-12-31",
@@ -1344,7 +1451,8 @@
             "stockBasedCompensation": "746000000",
             "changeInCashAndCashEquivalents": "599000000",
             "changeInExchangeRate": "-56000000",
-            "netIncome": "1562000000"
+            "netIncome": "1562000000",
+            "reportedDate": "2016-01-27"
         },
         {
             "fiscalDateEnding": "2015-09-30",
@@ -1376,7 +1484,8 @@
             "stockBasedCompensation": "757000000",
             "changeInCashAndCashEquivalents": "-815000000",
             "changeInExchangeRate": "-22000000",
-            "netIncome": "896000000"
+            "netIncome": "896000000",
+            "reportedDate": "2015-11-04"
         },
         {
             "fiscalDateEnding": "2015-06-30",
@@ -1408,7 +1517,8 @@
             "stockBasedCompensation": "763000000",
             "changeInCashAndCashEquivalents": "1704000000",
             "changeInExchangeRate": "46000000",
-            "netIncome": "719000000"
+            "netIncome": "719000000",
+            "reportedDate": "2015-07-29"
         },
         {
             "fiscalDateEnding": "2015-03-31",
@@ -1440,7 +1550,8 @@
             "stockBasedCompensation": "694000000",
             "changeInCashAndCashEquivalents": "-896000000",
             "changeInExchangeRate": "-123000000",
-            "netIncome": "512000000"
+            "netIncome": "512000000",
+            "reportedDate": "2015-04-22"
         },
         {
             "fiscalDateEnding": "2014-12-31",
@@ -1472,7 +1583,8 @@
             "stockBasedCompensation": "845000000",
             "changeInCashAndCashEquivalents": "-4684000000",
             "changeInExchangeRate": "-52000000",
-            "netIncome": "701000000"
+            "netIncome": "701000000",
+            "reportedDate": "2015-01-28"
         },
         {
             "fiscalDateEnding": "2014-09-30",
@@ -1504,7 +1616,8 @@
             "stockBasedCompensation": "353000000",
             "changeInCashAndCashEquivalents": "4615000000",
             "changeInExchangeRate": "-68000000",
-            "netIncome": "806000000"
+            "netIncome": "806000000",
+            "reportedDate": "2014-10-28"
         },
         {
             "fiscalDateEnding": "2014-06-30",
@@ -1536,7 +1649,8 @@
             "stockBasedCompensation": "314000000",
             "changeInCashAndCashEquivalents": "1386000000",
             "changeInExchangeRate": "-3000000",
-            "netIncome": "791000000"
+            "netIncome": "791000000",
+            "reportedDate": "2014-07-23"
         },
         {
             "fiscalDateEnding": "2014-03-31",
@@ -1568,7 +1682,8 @@
             "stockBasedCompensation": "274000000",
             "changeInCashAndCashEquivalents": "-325000000",
             "changeInExchangeRate": "None",
-            "netIncome": "642000000"
+            "netIncome": "642000000",
+            "reportedDate": "2014-04-23"
         },
         {
             "fiscalDateEnding": "2013-12-31",
@@ -1600,7 +1715,8 @@
             "stockBasedCompensation": "273000000",
             "changeInCashAndCashEquivalents": "223000000",
             "changeInExchangeRate": "1000000",
-            "netIncome": "523000000"
+            "netIncome": "523000000",
+            "reportedDate": "2014-01-29"
         },
         {
             "fiscalDateEnding": "2013-09-30",
@@ -1632,7 +1748,8 @@
             "stockBasedCompensation": "239000000",
             "changeInCashAndCashEquivalents": "99000000",
             "changeInExchangeRate": "14000000",
-            "netIncome": "425000000"
+            "netIncome": "425000000",
+            "reportedDate": "2013-10-30"
         },
         {
             "fiscalDateEnding": "2013-06-30",
@@ -1664,7 +1781,8 @@
             "stockBasedCompensation": "224000000",
             "changeInCashAndCashEquivalents": "676000000",
             "changeInExchangeRate": "1000000",
-            "netIncome": "333000000"
+            "netIncome": "333000000",
+            "reportedDate": "2013-07-24"
         },
         {
             "fiscalDateEnding": "2013-03-31",
@@ -1674,7 +1792,7 @@
             "proceedsFromOperatingActivities": "None",
             "changeInOperatingLiabilities": "None",
             "changeInOperatingAssets": "None",
-            "depreciationDepletionAndAmortization": "241000000",
+            "depreciationDepletionAndAmortization": "233000000",
             "capitalExpenditures": "327000000",
             "changeInReceivables": "54000000",
             "changeInInventory": "-13000000",
@@ -1696,7 +1814,8 @@
             "stockBasedCompensation": "170000000",
             "changeInCashAndCashEquivalents": "-59000000",
             "changeInExchangeRate": "-8000000",
-            "netIncome": "219000000"
+            "netIncome": "219000000",
+            "reportedDate": "2013-05-01"
         },
         {
             "fiscalDateEnding": "2012-12-31",
@@ -1728,7 +1847,8 @@
             "stockBasedCompensation": "184000000",
             "changeInCashAndCashEquivalents": "None",
             "changeInExchangeRate": "None",
-            "netIncome": "64000000"
+            "netIncome": "64000000",
+            "reportedDate": "2013-01-30"
         },
         {
             "fiscalDateEnding": "2012-09-30",
@@ -1760,7 +1880,8 @@
             "stockBasedCompensation": "179000000",
             "changeInCashAndCashEquivalents": "None",
             "changeInExchangeRate": "None",
-            "netIncome": "-59000000"
+            "netIncome": "-59000000",
+            "reportedDate": "2012-10-23"
         },
         {
             "fiscalDateEnding": "2012-06-30",
@@ -1792,7 +1913,8 @@
             "stockBasedCompensation": "1106000000",
             "changeInCashAndCashEquivalents": "None",
             "changeInExchangeRate": "None",
-            "netIncome": "-157000000"
+            "netIncome": "-157000000",
+            "reportedDate": "2012-07-26"
         },
         {
             "fiscalDateEnding": "2012-03-31",
@@ -1824,7 +1946,8 @@
             "stockBasedCompensation": "103000000",
             "changeInCashAndCashEquivalents": "None",
             "changeInExchangeRate": "None",
-            "netIncome": "205000000"
+            "netIncome": "205000000",
+            "reportedDate": "2012-05-30"
         },
         {
             "fiscalDateEnding": "2011-12-31",
@@ -1856,7 +1979,8 @@
             "stockBasedCompensation": "76000000",
             "changeInCashAndCashEquivalents": "None",
             "changeInExchangeRate": "None",
-            "netIncome": "302000000"
+            "netIncome": "302000000",
+            "reportedDate": null
         },
         {
             "fiscalDateEnding": "2011-09-30",
@@ -1888,7 +2012,8 @@
             "stockBasedCompensation": "70000000",
             "changeInCashAndCashEquivalents": "None",
             "changeInExchangeRate": "None",
-            "netIncome": "227000000"
+            "netIncome": "227000000",
+            "reportedDate": null
         },
         {
             "fiscalDateEnding": "2011-06-30",
@@ -1920,7 +2045,8 @@
             "stockBasedCompensation": "64000000",
             "changeInCashAndCashEquivalents": "None",
             "changeInExchangeRate": "None",
-            "netIncome": "240000000"
+            "netIncome": "240000000",
+            "reportedDate": null
         },
         {
             "fiscalDateEnding": "2011-03-31",
@@ -1952,7 +2078,8 @@
             "stockBasedCompensation": "7000000",
             "changeInCashAndCashEquivalents": "None",
             "changeInExchangeRate": "None",
-            "netIncome": "233000000"
+            "netIncome": "233000000",
+            "reportedDate": null
         },
         {
             "fiscalDateEnding": "2010-12-31",
@@ -1984,7 +2111,8 @@
             "stockBasedCompensation": "None",
             "changeInCashAndCashEquivalents": "None",
             "changeInExchangeRate": "None",
-            "netIncome": "251000000"
+            "netIncome": "251000000",
+            "reportedDate": null
         },
         {
             "fiscalDateEnding": "2010-09-30",
@@ -2016,7 +2144,8 @@
             "stockBasedCompensation": "None",
             "changeInCashAndCashEquivalents": "None",
             "changeInExchangeRate": "None",
-            "netIncome": "131000000"
+            "netIncome": "131000000",
+            "reportedDate": null
         },
         {
             "fiscalDateEnding": "2010-06-30",
@@ -2048,7 +2177,8 @@
             "stockBasedCompensation": "None",
             "changeInCashAndCashEquivalents": "None",
             "changeInExchangeRate": "None",
-            "netIncome": "129000000"
+            "netIncome": "129000000",
+            "reportedDate": null
         },
         {
             "fiscalDateEnding": "2010-03-31",
@@ -2080,7 +2210,8 @@
             "stockBasedCompensation": "None",
             "changeInCashAndCashEquivalents": "None",
             "changeInExchangeRate": "None",
-            "netIncome": "95000000"
+            "netIncome": "95000000",
+            "reportedDate": null
         }
     ]
 }

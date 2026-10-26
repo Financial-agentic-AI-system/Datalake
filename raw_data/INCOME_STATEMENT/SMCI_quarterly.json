@@ -3,32 +3,62 @@
     "period": "quarterly",
     "reports": [
         {
+            "fiscalDateEnding": "2026-06-30",
+            "reportedCurrency": "USD",
+            "grossProfit": "1942631000",
+            "totalRevenue": "11119777000",
+            "costOfRevenue": "9177146000",
+            "costofGoodsAndServicesSold": "9177146000",
+            "operatingIncome": "1488064000",
+            "sellingGeneralAndAdministrative": "110991000",
+            "researchAndDevelopment": "201498000",
+            "operatingExpenses": "454567000",
+            "investmentIncomeNet": "None",
+            "netInterestIncome": "-40717000",
+            "interestIncome": "39085000",
+            "interestExpense": "79802000",
+            "nonInterestIncome": "None",
+            "otherNonOperatingIncome": "None",
+            "depreciation": "None",
+            "depreciationAndAmortization": "-12283000",
+            "incomeBeforeTax": "1470829000",
+            "incomeTaxExpense": "290130000",
+            "interestAndDebtExpense": "None",
+            "netIncomeFromContinuingOperations": "1178217000",
+            "comprehensiveIncomeNetOfTax": "None",
+            "ebit": "1549338000",
+            "ebitda": "1537055000",
+            "netIncome": "1178217000",
+            "reportedDate": "2026-08-11"
+        },
+        {
             "fiscalDateEnding": "2026-03-31",
-            "reportedCurrency": "None",
+            "reportedCurrency": "USD",
             "grossProfit": "1018680000",
             "totalRevenue": "10243014000",
             "costOfRevenue": "9224334000",
             "costofGoodsAndServicesSold": "9224334000",
             "operatingIncome": "625868000",
-            "sellingGeneralAndAdministrative": "151518000",
+            "sellingGeneralAndAdministrative": "87643000",
             "researchAndDevelopment": "215659000",
             "operatingExpenses": "392812000",
             "investmentIncomeNet": "None",
-            "netInterestIncome": "None",
-            "interestIncome": "None",
-            "interestExpense": "165061000",
+            "netInterestIncome": "-19046000",
+            "interestIncome": "45437000",
+            "interestExpense": "64483000",
             "nonInterestIncome": "None",
             "otherNonOperatingIncome": "None",
             "depreciation": "None",
-            "depreciationAndAmortization": "-33620000",
-            "incomeBeforeTax": "611567000",
-            "incomeTaxExpense": "-405511000",
+            "depreciationAndAmortization": "22932000",
+            "incomeBeforeTax": "610274000",
+            "incomeTaxExpense": "126887000",
             "interestAndDebtExpense": "None",
-            "netIncomeFromContinuingOperations": "None",
+            "netIncomeFromContinuingOperations": "483387000",
             "comprehensiveIncomeNetOfTax": "None",
-            "ebit": "446506000",
-            "ebitda": "412886000",
-            "netIncome": "1017078000"
+            "ebit": "675452000",
+            "ebitda": "698384000",
+            "netIncome": "483387000",
+            "reportedDate": "2026-05-05"
         },
         {
             "fiscalDateEnding": "2025-12-31",
@@ -48,15 +78,16 @@
             "nonInterestIncome": "None",
             "otherNonOperatingIncome": "None",
             "depreciation": "None",
-            "depreciationAndAmortization": "13013000",
+            "depreciationAndAmortization": "22417000",
             "incomeBeforeTax": "499715000",
             "incomeTaxExpense": "99151000",
             "interestAndDebtExpense": "None",
             "netIncomeFromContinuingOperations": "400564000",
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "525565000",
-            "ebitda": "538578000",
-            "netIncome": "400564000"
+            "ebitda": "547982000",
+            "netIncome": "400564000",
+            "reportedDate": "2026-02-03"
         },
         {
             "fiscalDateEnding": "2025-09-30",
@@ -84,7 +115,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "233483000",
             "ebitda": "254090000",
-            "netIncome": "168285000"
+            "netIncome": "168285000",
+            "reportedDate": "2025-11-04"
         },
         {
             "fiscalDateEnding": "2025-06-30",
@@ -112,35 +144,37 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "245007000",
             "ebitda": "263643000",
-            "netIncome": "195154000"
+            "netIncome": "195154000",
+            "reportedDate": "2025-08-05"
         },
         {
             "fiscalDateEnding": "2025-03-31",
             "reportedCurrency": "USD",
             "grossProfit": "440218000",
             "totalRevenue": "4599913000",
-            "costOfRevenue": "4159694999",
-            "costofGoodsAndServicesSold": "4159694999",
+            "costOfRevenue": "4159695000",
+            "costofGoodsAndServicesSold": "4159695000",
             "operatingIncome": "146780000",
             "sellingGeneralAndAdministrative": "70603000",
             "researchAndDevelopment": "162857000",
             "operatingExpenses": "293438000",
             "investmentIncomeNet": "None",
             "netInterestIncome": "-13402000",
-            "interestIncome": "None",
+            "interestIncome": "14654000",
             "interestExpense": "13402000",
             "nonInterestIncome": "None",
             "otherNonOperatingIncome": "None",
             "depreciation": "None",
-            "depreciationAndAmortization": "10745000",
+            "depreciationAndAmortization": "15160000",
             "incomeBeforeTax": "114620000",
             "incomeTaxExpense": "5843000",
             "interestAndDebtExpense": "None",
             "netIncomeFromContinuingOperations": "108777000",
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "128467000",
-            "ebitda": "139212000",
-            "netIncome": "108777000"
+            "ebitda": "143627000",
+            "netIncome": "108777000",
+            "reportedDate": "2025-05-06"
         },
         {
             "fiscalDateEnding": "2024-12-31",
@@ -168,7 +202,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "381583000",
             "ebitda": "396466000",
-            "netIncome": "320596000"
+            "netIncome": "320596000",
+            "reportedDate": "2025-02-25"
         },
         {
             "fiscalDateEnding": "2024-09-30",
@@ -196,7 +231,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "516432000",
             "ebitda": "530512000",
-            "netIncome": "424327000"
+            "netIncome": "424327000",
+            "reportedDate": "2024-11-05"
         },
         {
             "fiscalDateEnding": "2024-06-30",
@@ -206,7 +242,7 @@
             "costOfRevenue": "4808560000",
             "costofGoodsAndServicesSold": "4808560000",
             "operatingIncome": "288486000",
-            "sellingGeneralAndAdministrative": "63601000",
+            "sellingGeneralAndAdministrative": "74109000",
             "researchAndDevelopment": "127471000",
             "operatingExpenses": "257543000",
             "investmentIncomeNet": "None",
@@ -216,27 +252,28 @@
             "nonInterestIncome": "None",
             "otherNonOperatingIncome": "None",
             "depreciation": "None",
-            "depreciationAndAmortization": "10287000",
+            "depreciationAndAmortization": "11811000",
             "incomeBeforeTax": "298803000",
             "incomeTaxExpense": "1559000",
             "interestAndDebtExpense": "None",
             "netIncomeFromContinuingOperations": "297244000",
             "comprehensiveIncomeNetOfTax": "None",
-            "ebit": "292641000",
-            "ebitda": "302928000",
-            "netIncome": "297244000"
+            "ebit": "302441000",
+            "ebitda": "314252000",
+            "netIncome": "297244000",
+            "reportedDate": "2024-08-06"
         },
         {
             "fiscalDateEnding": "2024-03-31",
             "reportedCurrency": "USD",
-            "grossProfit": "597368000",
+            "grossProfit": "775580000",
             "totalRevenue": "3850066000",
-            "costOfRevenue": "3252698000",
-            "costofGoodsAndServicesSold": "3252698000",
-            "operatingIncome": "378314000",
+            "costOfRevenue": "5161676000",
+            "costofGoodsAndServicesSold": "5161676000",
+            "operatingIncome": "509199000",
             "sellingGeneralAndAdministrative": "65284000",
-            "researchAndDevelopment": "116226000",
-            "operatingExpenses": "219054000",
+            "researchAndDevelopment": "132243000",
+            "operatingExpenses": "266381000",
             "investmentIncomeNet": "None",
             "netInterestIncome": "-6246000",
             "interestIncome": "None",
@@ -244,27 +281,28 @@
             "nonInterestIncome": "None",
             "otherNonOperatingIncome": "None",
             "depreciation": "None",
-            "depreciationAndAmortization": "10399000",
-            "incomeBeforeTax": "382476000",
-            "incomeTaxExpense": "-19983000",
+            "depreciationAndAmortization": "14080000",
+            "incomeBeforeTax": "499059000",
+            "incomeTaxExpense": "74732000",
             "interestAndDebtExpense": "None",
             "netIncomeFromContinuingOperations": "402459000",
             "comprehensiveIncomeNetOfTax": "None",
-            "ebit": "388349000",
-            "ebitda": "398748000",
-            "netIncome": "402459000"
+            "ebit": "516432000",
+            "ebitda": "530512000",
+            "netIncome": "424327000",
+            "reportedDate": "2024-04-30"
         },
         {
             "fiscalDateEnding": "2023-12-31",
             "reportedCurrency": "USD",
-            "grossProfit": "564322000",
+            "grossProfit": "546029000",
             "totalRevenue": "3664924000",
-            "costOfRevenue": "3100602000",
-            "costofGoodsAndServicesSold": "3100602000",
-            "operatingIncome": "371464000",
+            "costOfRevenue": "4808560000",
+            "costofGoodsAndServicesSold": "4808560000",
+            "operatingIncome": "288486000",
             "sellingGeneralAndAdministrative": "74109000",
-            "researchAndDevelopment": "108824000",
-            "operatingExpenses": "192858000",
+            "researchAndDevelopment": "127471000",
+            "operatingExpenses": "257543000",
             "investmentIncomeNet": "None",
             "netInterestIncome": "-8131000",
             "interestIncome": "None",
@@ -272,15 +310,16 @@
             "nonInterestIncome": "None",
             "otherNonOperatingIncome": "None",
             "depreciation": "None",
-            "depreciationAndAmortization": "9620000",
-            "incomeBeforeTax": "357471000",
-            "incomeTaxExpense": "61503000",
+            "depreciationAndAmortization": "11811000",
+            "incomeBeforeTax": "298803000",
+            "incomeTaxExpense": "1559000",
             "interestAndDebtExpense": "None",
             "netIncomeFromContinuingOperations": "295968000",
             "comprehensiveIncomeNetOfTax": "None",
-            "ebit": "363578000",
-            "ebitda": "373198000",
-            "netIncome": "295968000"
+            "ebit": "302441000",
+            "ebitda": "314252000",
+            "netIncome": "297244000",
+            "reportedDate": "2024-01-29"
         },
         {
             "fiscalDateEnding": "2023-09-30",
@@ -308,7 +347,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "179123000",
             "ebitda": "188278000",
-            "netIncome": "156995000"
+            "netIncome": "156995000",
+            "reportedDate": "2023-11-01"
         },
         {
             "fiscalDateEnding": "2023-06-30",
@@ -336,15 +376,16 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "228760000",
             "ebitda": "237732000",
-            "netIncome": "193569000"
+            "netIncome": "193569000",
+            "reportedDate": "2023-08-08"
         },
         {
             "fiscalDateEnding": "2023-03-31",
             "reportedCurrency": "USD",
             "grossProfit": "226359000",
             "totalRevenue": "1283296000",
-            "costOfRevenue": "1056936999",
-            "costofGoodsAndServicesSold": "1056936999",
+            "costOfRevenue": "1056937000",
+            "costofGoodsAndServicesSold": "1056937000",
             "operatingIncome": "99082000",
             "sellingGeneralAndAdministrative": "24450000",
             "researchAndDevelopment": "77515000",
@@ -364,7 +405,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "99004000",
             "ebitda": "107740000",
-            "netIncome": "85846000"
+            "netIncome": "85846000",
+            "reportedDate": "2023-05-02"
         },
         {
             "fiscalDateEnding": "2022-12-31",
@@ -392,7 +434,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "208847000",
             "ebitda": "217496000",
-            "netIncome": "176167000"
+            "netIncome": "176167000",
+            "reportedDate": "2023-01-31"
         },
         {
             "fiscalDateEnding": "2022-09-30",
@@ -420,7 +463,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "228177000",
             "ebitda": "236724000",
-            "netIncome": "184416000"
+            "netIncome": "184416000",
+            "reportedDate": "2022-11-01"
         },
         {
             "fiscalDateEnding": "2022-06-30",
@@ -448,7 +492,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "169186000",
             "ebitda": "177608000",
-            "netIncome": "140822000"
+            "netIncome": "140822000",
+            "reportedDate": "2022-08-09"
         },
         {
             "fiscalDateEnding": "2022-03-31",
@@ -457,10 +502,10 @@
             "totalRevenue": "1355490000",
             "costOfRevenue": "1144715000",
             "costofGoodsAndServicesSold": "1144715000",
-            "operatingIncome": "91777000",
+            "operatingIncome": "89777000",
             "sellingGeneralAndAdministrative": "27773000",
             "researchAndDevelopment": "70869000",
-            "operatingExpenses": "118998000",
+            "operatingExpenses": "120998000",
             "investmentIncomeNet": "None",
             "netInterestIncome": "-1531000",
             "interestIncome": "None",
@@ -476,7 +521,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "94440000",
             "ebitda": "102808000",
-            "netIncome": "76972000"
+            "netIncome": "76972000",
+            "reportedDate": "2022-05-03"
         },
         {
             "fiscalDateEnding": "2021-12-31",
@@ -496,15 +542,16 @@
             "nonInterestIncome": "None",
             "otherNonOperatingIncome": "-368000",
             "depreciation": "None",
-            "depreciationAndAmortization": "8132999",
+            "depreciationAndAmortization": "8133000",
             "incomeBeforeTax": "49531000",
             "incomeTaxExpense": "7599000",
             "interestAndDebtExpense": "None",
             "netIncomeFromContinuingOperations": "41932000",
             "comprehensiveIncomeNetOfTax": "None",
-            "ebit": "50442001",
+            "ebit": "50442000",
             "ebitda": "58575000",
-            "netIncome": "41932000"
+            "netIncome": "41932000",
+            "reportedDate": "2022-02-01"
         },
         {
             "fiscalDateEnding": "2021-09-30",
@@ -532,13 +579,14 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "29178000",
             "ebitda": "36726000",
-            "netIncome": "25437000"
+            "netIncome": "25437000",
+            "reportedDate": "2021-11-02"
         },
         {
             "fiscalDateEnding": "2021-06-30",
             "reportedCurrency": "USD",
             "grossProfit": "145511000",
-            "totalRevenue": "1068984999",
+            "totalRevenue": "1068985000",
             "costOfRevenue": "923474000",
             "costofGoodsAndServicesSold": "923474000",
             "operatingIncome": "39081000",
@@ -560,7 +608,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "37610000",
             "ebitda": "44491000",
-            "netIncome": "39162000"
+            "netIncome": "39162000",
+            "reportedDate": "2021-08-10"
         },
         {
             "fiscalDateEnding": "2021-03-31",
@@ -588,7 +637,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "19072000",
             "ebitda": "25949000",
-            "netIncome": "18428000"
+            "netIncome": "18428000",
+            "reportedDate": "2021-05-04"
         },
         {
             "fiscalDateEnding": "2020-12-31",
@@ -616,12 +666,13 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "34826000",
             "ebitda": "41736000",
-            "netIncome": "27674000"
+            "netIncome": "27674000",
+            "reportedDate": "2021-02-02"
         },
         {
             "fiscalDateEnding": "2020-09-30",
             "reportedCurrency": "USD",
-            "grossProfit": "129914999",
+            "grossProfit": "129915000",
             "totalRevenue": "762250000",
             "costOfRevenue": "632335000",
             "costofGoodsAndServicesSold": "632335000",
@@ -644,7 +695,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "29605000",
             "ebitda": "37122000",
-            "netIncome": "26601000"
+            "netIncome": "26601000",
+            "reportedDate": "2020-11-03"
         },
         {
             "fiscalDateEnding": "2020-06-30",
@@ -672,7 +724,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "8728000",
             "ebitda": "16228000",
-            "netIncome": "18450000"
+            "netIncome": "18450000",
+            "reportedDate": "2020-08-11"
         },
         {
             "fiscalDateEnding": "2020-03-31",
@@ -700,7 +753,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "16483000",
             "ebitda": "23566000",
-            "netIncome": "15807000"
+            "netIncome": "15807000",
+            "reportedDate": "2020-05-07"
         },
         {
             "fiscalDateEnding": "2019-12-31",
@@ -728,7 +782,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "27399000",
             "ebitda": "34462000",
-            "netIncome": "23706000"
+            "netIncome": "23706000",
+            "reportedDate": "2020-02-06"
         },
         {
             "fiscalDateEnding": "2019-09-30",
@@ -749,14 +804,15 @@
             "otherNonOperatingIncome": "2600000",
             "depreciation": "None",
             "depreciationAndAmortization": "6826000",
-            "incomeBeforeTax": "34912999",
+            "incomeBeforeTax": "34913000",
             "incomeTaxExpense": "8568000",
             "interestAndDebtExpense": "None",
             "netIncomeFromContinuingOperations": "25334000",
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "34454000",
             "ebitda": "41280000",
-            "netIncome": "26345000"
+            "netIncome": "26345000",
+            "reportedDate": "2019-12-20"
         },
         {
             "fiscalDateEnding": "2019-06-30",
@@ -784,19 +840,20 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "30140000",
             "ebitda": "36157000",
-            "netIncome": "23710000"
+            "netIncome": "23710000",
+            "reportedDate": "2019-08-15"
         },
         {
             "fiscalDateEnding": "2019-03-31",
             "reportedCurrency": "USD",
-            "grossProfit": "96798000",
-            "totalRevenue": "717869000",
-            "costOfRevenue": "621071000",
-            "costofGoodsAndServicesSold": "621071000",
-            "operatingIncome": "27497000",
-            "sellingGeneralAndAdministrative": "12247000",
-            "researchAndDevelopment": "38264000",
-            "operatingExpenses": "69301000",
+            "grossProfit": "88190000",
+            "totalRevenue": "743499000",
+            "costOfRevenue": "584693000",
+            "costofGoodsAndServicesSold": "584693000",
+            "operatingIncome": "20495000",
+            "sellingGeneralAndAdministrative": "11588000",
+            "researchAndDevelopment": "40898000",
+            "operatingExpenses": "67695000",
             "investmentIncomeNet": "None",
             "netInterestIncome": "-1271000",
             "interestIncome": "1271000",
@@ -805,14 +862,15 @@
             "otherNonOperatingIncome": "-486000",
             "depreciation": "None",
             "depreciationAndAmortization": "4589000",
-            "incomeBeforeTax": "26691000",
-            "incomeTaxExpense": "9561000",
+            "incomeBeforeTax": "18270000",
+            "incomeTaxExpense": "3610000",
             "interestAndDebtExpense": "None",
             "netIncomeFromContinuingOperations": "11005000",
             "comprehensiveIncomeNetOfTax": "None",
-            "ebit": "27483000",
-            "ebitda": "32072000",
-            "netIncome": "17130000"
+            "ebit": "19185000",
+            "ebitda": "23774000",
+            "netIncome": "14660000",
+            "reportedDate": "2019-06-29"
         },
         {
             "fiscalDateEnding": "2018-12-31",
@@ -840,7 +898,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "25741000",
             "ebitda": "31904000",
-            "netIncome": "18220000"
+            "netIncome": "18220000",
+            "reportedDate": "2019-03-30"
         },
         {
             "fiscalDateEnding": "2018-09-30",
@@ -868,7 +927,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "28493000",
             "ebitda": "34439000",
-            "netIncome": "19342000"
+            "netIncome": "19342000",
+            "reportedDate": "2018-11-16"
         },
         {
             "fiscalDateEnding": "2018-06-30",
@@ -896,7 +956,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "42320000",
             "ebitda": "47980000",
-            "netIncome": "26274000"
+            "netIncome": "26274000",
+            "reportedDate": "2018-08-21"
         },
         {
             "fiscalDateEnding": "2018-03-31",
@@ -924,7 +985,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "20797000",
             "ebitda": "26779000",
-            "netIncome": "14595000"
+            "netIncome": "14595000",
+            "reportedDate": "2018-05-03"
         },
         {
             "fiscalDateEnding": "2017-12-31",
@@ -952,12 +1014,13 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "22301000",
             "ebitda": "27903000",
-            "netIncome": "-783000"
+            "netIncome": "-783000",
+            "reportedDate": "2018-03-31"
         },
         {
             "fiscalDateEnding": "2017-09-30",
             "reportedCurrency": "USD",
-            "grossProfit": "86053999",
+            "grossProfit": "86054000",
             "totalRevenue": "716737000",
             "costOfRevenue": "630683000",
             "costofGoodsAndServicesSold": "630683000",
@@ -980,7 +1043,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "8523000",
             "ebitda": "13125000",
-            "netIncome": "6079000"
+            "netIncome": "6079000",
+            "reportedDate": "2017-10-26"
         },
         {
             "fiscalDateEnding": "2017-06-30",
@@ -1008,7 +1072,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "20495000",
             "ebitda": "25084000",
-            "netIncome": "14660000"
+            "netIncome": "14660000",
+            "reportedDate": "2017-08-03"
         },
         {
             "fiscalDateEnding": "2017-03-31",
@@ -1018,7 +1083,7 @@
             "costOfRevenue": "529461000",
             "costofGoodsAndServicesSold": "529461000",
             "operatingIncome": "21525000",
-            "sellingGeneralAndAdministrative": "12874000",
+            "sellingGeneralAndAdministrative": "11546000",
             "researchAndDevelopment": "36017000",
             "operatingExpenses": "63812000",
             "investmentIncomeNet": "None",
@@ -1030,25 +1095,26 @@
             "depreciation": "None",
             "depreciationAndAmortization": "4057000",
             "incomeBeforeTax": "19373000",
-            "incomeTaxExpense": "4022999",
+            "incomeTaxExpense": "4023000",
             "interestAndDebtExpense": "None",
             "netIncomeFromContinuingOperations": "15350000",
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "19931000",
             "ebitda": "23988000",
-            "netIncome": "15350000"
+            "netIncome": "15350000",
+            "reportedDate": "2017-04-27"
         },
         {
             "fiscalDateEnding": "2016-12-31",
             "reportedCurrency": "USD",
-            "grossProfit": "100932000",
+            "grossProfit": "96136000",
             "totalRevenue": "663200000",
-            "costOfRevenue": "562268000",
-            "costofGoodsAndServicesSold": "562268000",
+            "costOfRevenue": "567064000",
+            "costofGoodsAndServicesSold": "567064000",
             "operatingIncome": "33521000",
-            "sellingGeneralAndAdministrative": "9429000",
+            "sellingGeneralAndAdministrative": "10381000",
             "researchAndDevelopment": "35458000",
-            "operatingExpenses": "67411000",
+            "operatingExpenses": "62615000",
             "investmentIncomeNet": "None",
             "netInterestIncome": "None",
             "interestIncome": "None",
@@ -1064,19 +1130,20 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "34211000",
             "ebitda": "38120000",
-            "netIncome": "22876000"
+            "netIncome": "22876000",
+            "reportedDate": "2017-01-26"
         },
         {
             "fiscalDateEnding": "2016-09-30",
             "reportedCurrency": "USD",
-            "grossProfit": "87800000",
+            "grossProfit": "82552000",
             "totalRevenue": "528763000",
-            "costOfRevenue": "440963000",
-            "costofGoodsAndServicesSold": "440963000",
+            "costOfRevenue": "446211000",
+            "costofGoodsAndServicesSold": "446211000",
             "operatingIncome": "22423000",
-            "sellingGeneralAndAdministrative": "10755000",
+            "sellingGeneralAndAdministrative": "10816000",
             "researchAndDevelopment": "34150000",
-            "operatingExpenses": "65376999",
+            "operatingExpenses": "60129000",
             "investmentIncomeNet": "None",
             "netInterestIncome": "None",
             "interestIncome": "None",
@@ -1092,7 +1159,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "21974000",
             "ebitda": "25776000",
-            "netIncome": "15373000"
+            "netIncome": "15373000",
+            "reportedDate": "2016-10-27"
         },
         {
             "fiscalDateEnding": "2016-06-30",
@@ -1118,21 +1186,22 @@
             "interestAndDebtExpense": "None",
             "netIncomeFromContinuingOperations": "6971000",
             "comprehensiveIncomeNetOfTax": "None",
-            "ebit": "11839000",
-            "ebitda": "15583000",
-            "netIncome": "6971000"
+            "ebit": "11879000",
+            "ebitda": "15623000",
+            "netIncome": "6971000",
+            "reportedDate": "2016-08-04"
         },
         {
             "fiscalDateEnding": "2016-03-31",
             "reportedCurrency": "USD",
-            "grossProfit": "79152000",
-            "totalRevenue": "532721000",
-            "costOfRevenue": "453569000",
-            "costofGoodsAndServicesSold": "453569000",
-            "operatingIncome": "24445000",
-            "sellingGeneralAndAdministrative": "8984000",
-            "researchAndDevelopment": "31256000",
-            "operatingExpenses": "54707000",
+            "grossProfit": "78983000",
+            "totalRevenue": "513468000",
+            "costOfRevenue": "434485000",
+            "costofGoodsAndServicesSold": "434485000",
+            "operatingIncome": "23708000",
+            "sellingGeneralAndAdministrative": "9487000",
+            "researchAndDevelopment": "31726000",
+            "operatingExpenses": "55275000",
             "investmentIncomeNet": "None",
             "netInterestIncome": "None",
             "interestIncome": "None",
@@ -1141,26 +1210,27 @@
             "otherNonOperatingIncome": "20000",
             "depreciation": "None",
             "depreciationAndAmortization": "3585000",
-            "incomeBeforeTax": "24048000",
-            "incomeTaxExpense": "7386000",
+            "incomeBeforeTax": "23438000",
+            "incomeTaxExpense": "7392000",
             "interestAndDebtExpense": "None",
             "netIncomeFromContinuingOperations": "16662000",
             "comprehensiveIncomeNetOfTax": "None",
-            "ebit": "24445000",
-            "ebitda": "28030000",
-            "netIncome": "16662000"
+            "ebit": "23855000",
+            "ebitda": "27440000",
+            "netIncome": "16046000",
+            "reportedDate": "2016-04-28"
         },
         {
             "fiscalDateEnding": "2015-12-31",
             "reportedCurrency": "USD",
-            "grossProfit": "106362000",
-            "totalRevenue": "638964000",
-            "costOfRevenue": "532602000",
-            "costofGoodsAndServicesSold": "532602000",
-            "operatingIncome": "49126000",
-            "sellingGeneralAndAdministrative": "10511000",
-            "researchAndDevelopment": "30264000",
-            "operatingExpenses": "57236000",
+            "grossProfit": "103187000",
+            "totalRevenue": "641235000",
+            "costOfRevenue": "538048000",
+            "costofGoodsAndServicesSold": "538048000",
+            "operatingIncome": "47614000",
+            "sellingGeneralAndAdministrative": "9853000",
+            "researchAndDevelopment": "30659000",
+            "operatingExpenses": "55573000",
             "investmentIncomeNet": "None",
             "netInterestIncome": "None",
             "interestIncome": "None",
@@ -1169,26 +1239,27 @@
             "otherNonOperatingIncome": "24000",
             "depreciation": "None",
             "depreciationAndAmortization": "3200000",
-            "incomeBeforeTax": "48750000",
-            "incomeTaxExpense": "14061000",
+            "incomeBeforeTax": "46572000",
+            "incomeTaxExpense": "13368000",
             "interestAndDebtExpense": "None",
             "netIncomeFromContinuingOperations": "34689000",
             "comprehensiveIncomeNetOfTax": "None",
-            "ebit": "47614000",
-            "ebitda": "50814000",
-            "netIncome": "34689000"
+            "ebit": "46972000",
+            "ebitda": "50172000",
+            "netIncome": "33204000",
+            "reportedDate": "2016-01-28"
         },
         {
             "fiscalDateEnding": "2015-09-30",
             "reportedCurrency": "USD",
-            "grossProfit": "82832000",
-            "totalRevenue": "530235000",
-            "costOfRevenue": "447403000",
-            "costofGoodsAndServicesSold": "447403000",
-            "operatingIncome": "32057000",
-            "sellingGeneralAndAdministrative": "8200000",
-            "researchAndDevelopment": "28326000",
-            "operatingExpenses": "50775000",
+            "grossProfit": "77475000",
+            "totalRevenue": "539104000",
+            "costOfRevenue": "461629000",
+            "costofGoodsAndServicesSold": "461629000",
+            "operatingIncome": "25205000",
+            "sellingGeneralAndAdministrative": "10546000",
+            "researchAndDevelopment": "28147000",
+            "operatingExpenses": "52270000",
             "investmentIncomeNet": "None",
             "netInterestIncome": "None",
             "interestIncome": "None",
@@ -1197,14 +1268,15 @@
             "otherNonOperatingIncome": "87000",
             "depreciation": "None",
             "depreciationAndAmortization": "2753000",
-            "incomeBeforeTax": "31820000",
-            "incomeTaxExpense": "11326000",
+            "incomeBeforeTax": "26949000",
+            "incomeTaxExpense": "9598000",
             "interestAndDebtExpense": "None",
             "netIncomeFromContinuingOperations": "13699000",
             "comprehensiveIncomeNetOfTax": "None",
-            "ebit": "25205000",
-            "ebitda": "27958000",
-            "netIncome": "20494000"
+            "ebit": "27273000",
+            "ebitda": "30026000",
+            "netIncome": "17351000",
+            "reportedDate": "2015-10-22"
         },
         {
             "fiscalDateEnding": "2015-06-30",
@@ -1230,9 +1302,10 @@
             "interestAndDebtExpense": "None",
             "netIncomeFromContinuingOperations": "26702000",
             "comprehensiveIncomeNetOfTax": "None",
-            "ebit": "37587000",
-            "ebitda": "39790000",
-            "netIncome": "26702000"
+            "ebit": "40810000",
+            "ebitda": "43013000",
+            "netIncome": "26702000",
+            "reportedDate": "2015-09-10"
         },
         {
             "fiscalDateEnding": "2015-03-31",
@@ -1258,9 +1331,10 @@
             "interestAndDebtExpense": "None",
             "netIncomeFromContinuingOperations": "23056000",
             "comprehensiveIncomeNetOfTax": "None",
-            "ebit": "31448000",
-            "ebitda": "33533000",
-            "netIncome": "23056000"
+            "ebit": "31469000",
+            "ebitda": "33554000",
+            "netIncome": "23056000",
+            "reportedDate": "2015-04-21"
         },
         {
             "fiscalDateEnding": "2014-12-31",
@@ -1286,9 +1360,10 @@
             "interestAndDebtExpense": "None",
             "netIncomeFromContinuingOperations": "31242000",
             "comprehensiveIncomeNetOfTax": "None",
-            "ebit": "42885000",
-            "ebitda": "44883000",
-            "netIncome": "31242000"
+            "ebit": "42921000",
+            "ebitda": "44919000",
+            "netIncome": "31242000",
+            "reportedDate": "2015-01-20"
         },
         {
             "fiscalDateEnding": "2014-09-30",
@@ -1316,7 +1391,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "31626000",
             "ebitda": "33473000",
-            "netIncome": "20863000"
+            "netIncome": "20863000",
+            "reportedDate": "2014-10-21"
         },
         {
             "fiscalDateEnding": "2014-06-30",
@@ -1342,9 +1418,10 @@
             "interestAndDebtExpense": "None",
             "netIncomeFromContinuingOperations": "16549000",
             "comprehensiveIncomeNetOfTax": "None",
-            "ebit": "26540000",
-            "ebitda": "28314000",
-            "netIncome": "16549000"
+            "ebit": "26559000",
+            "ebitda": "28333000",
+            "netIncome": "16549000",
+            "reportedDate": "2014-09-15"
         },
         {
             "fiscalDateEnding": "2014-03-31",
@@ -1370,9 +1447,10 @@
             "interestAndDebtExpense": "None",
             "netIncomeFromContinuingOperations": "16574000",
             "comprehensiveIncomeNetOfTax": "None",
-            "ebit": "21472000",
-            "ebitda": "23142000",
-            "netIncome": "16574000"
+            "ebit": "21482000",
+            "ebitda": "23152000",
+            "netIncome": "16574000",
+            "reportedDate": "2014-04-22"
         },
         {
             "fiscalDateEnding": "2013-12-31",
@@ -1398,9 +1476,10 @@
             "interestAndDebtExpense": "None",
             "netIncomeFromContinuingOperations": "13335000",
             "comprehensiveIncomeNetOfTax": "None",
-            "ebit": "20204000",
-            "ebitda": "21731000",
-            "netIncome": "13335000"
+            "ebit": "20250000",
+            "ebitda": "21777000",
+            "netIncome": "13335000",
+            "reportedDate": "2014-01-21"
         },
         {
             "fiscalDateEnding": "2013-09-30",
@@ -1426,9 +1505,10 @@
             "interestAndDebtExpense": "None",
             "netIncomeFromContinuingOperations": "7699000",
             "comprehensiveIncomeNetOfTax": "None",
-            "ebit": "12043000",
-            "ebitda": "13436000",
-            "netIncome": "7699000"
+            "ebit": "12060000",
+            "ebitda": "13453000",
+            "netIncome": "7699000",
+            "reportedDate": "2013-10-22"
         },
         {
             "fiscalDateEnding": "2013-06-30",
@@ -1456,7 +1536,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "12452000",
             "ebitda": "14387000",
-            "netIncome": "8426000"
+            "netIncome": "8426000",
+            "reportedDate": "2013-08-06"
         },
         {
             "fiscalDateEnding": "2013-03-31",
@@ -1484,7 +1565,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "5442000",
             "ebitda": "7368000",
-            "netIncome": "7040000"
+            "netIncome": "7040000",
+            "reportedDate": "2013-04-23"
         },
         {
             "fiscalDateEnding": "2012-12-31",
@@ -1512,7 +1594,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "7615000",
             "ebitda": "9634000",
-            "netIncome": "4914000"
+            "netIncome": "4914000",
+            "reportedDate": "2013-01-22"
         },
         {
             "fiscalDateEnding": "2012-09-30",
@@ -1521,10 +1604,10 @@
             "totalRevenue": "270707000",
             "costOfRevenue": "235692000",
             "costofGoodsAndServicesSold": "235692000",
-            "operatingIncome": "1680000",
-            "sellingGeneralAndAdministrative": "6348000",
+            "operatingIncome": "1682000",
+            "sellingGeneralAndAdministrative": "6346000",
             "researchAndDevelopment": "18221000",
-            "operatingExpenses": "33335000",
+            "operatingExpenses": "33333000",
             "investmentIncomeNet": "None",
             "netInterestIncome": "None",
             "interestIncome": "None",
@@ -1533,14 +1616,15 @@
             "otherNonOperatingIncome": "15000",
             "depreciation": "None",
             "depreciationAndAmortization": "1955000",
-            "incomeBeforeTax": "1540000",
+            "incomeBeforeTax": "1542000",
             "incomeTaxExpense": "643000",
             "interestAndDebtExpense": "None",
             "netIncomeFromContinuingOperations": "899000",
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "1697000",
             "ebitda": "3652000",
-            "netIncome": "899000"
+            "netIncome": "899000",
+            "reportedDate": "2012-10-23"
         },
         {
             "fiscalDateEnding": "2012-06-30",
@@ -1550,8 +1634,8 @@
             "costOfRevenue": "233448000",
             "costofGoodsAndServicesSold": "233448000",
             "operatingIncome": "9192000",
-            "sellingGeneralAndAdministrative": "8265000",
-            "researchAndDevelopment": "16032000",
+            "sellingGeneralAndAdministrative": "6285000",
+            "researchAndDevelopment": "17580000",
             "operatingExpenses": "33256000",
             "investmentIncomeNet": "None",
             "netInterestIncome": "None",
@@ -1568,7 +1652,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "9200000",
             "ebitda": "11157000",
-            "netIncome": "5510000"
+            "netIncome": "5510000",
+            "reportedDate": "2012-08-07"
         },
         {
             "fiscalDateEnding": "2012-03-31",
@@ -1596,7 +1681,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "9599000",
             "ebitda": "11566000",
-            "netIncome": "7077000"
+            "netIncome": "7077000",
+            "reportedDate": "2012-04-24"
         },
         {
             "fiscalDateEnding": "2011-12-31",
@@ -1624,7 +1710,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "13738000",
             "ebitda": "15350000",
-            "netIncome": "8774000"
+            "netIncome": "8774000",
+            "reportedDate": "2012-01-24"
         },
         {
             "fiscalDateEnding": "2011-09-30",
@@ -1652,7 +1739,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "13531000",
             "ebitda": "15066000",
-            "netIncome": "8492000"
+            "netIncome": "8492000",
+            "reportedDate": "2011-10-25"
         },
         {
             "fiscalDateEnding": "2011-06-30",
@@ -1680,7 +1768,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "14612000",
             "ebitda": "16075000",
-            "netIncome": "10731000"
+            "netIncome": "10731000",
+            "reportedDate": "2011-08-02"
         },
         {
             "fiscalDateEnding": "2011-03-31",
@@ -1708,7 +1797,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "15179000",
             "ebitda": "16565000",
-            "netIncome": "10696000"
+            "netIncome": "10696000",
+            "reportedDate": "2011-04-26"
         },
         {
             "fiscalDateEnding": "2010-12-31",
@@ -1736,7 +1826,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "16939000",
             "ebitda": "18261000",
-            "netIncome": "11569000"
+            "netIncome": "11569000",
+            "reportedDate": "2011-01-25"
         },
         {
             "fiscalDateEnding": "2010-09-30",
@@ -1764,7 +1855,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "12029000",
             "ebitda": "13311000",
-            "netIncome": "7217000"
+            "netIncome": "7217000",
+            "reportedDate": "2010-10-26"
         },
         {
             "fiscalDateEnding": "2010-06-30",
@@ -1792,7 +1884,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "11410000",
             "ebitda": "12613000",
-            "netIncome": "7715000"
+            "netIncome": "7715000",
+            "reportedDate": "2010-08-03"
         },
         {
             "fiscalDateEnding": "2010-03-31",
@@ -1820,7 +1913,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "10553000",
             "ebitda": "11731000",
-            "netIncome": "7733000"
+            "netIncome": "7733000",
+            "reportedDate": "2010-04-27"
         },
         {
             "fiscalDateEnding": "2009-12-31",
@@ -1848,7 +1942,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "12393000",
             "ebitda": "13510000",
-            "netIncome": "7604000"
+            "netIncome": "7604000",
+            "reportedDate": "2010-01-26"
         },
         {
             "fiscalDateEnding": "2009-09-30",
@@ -1876,7 +1971,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "6492000",
             "ebitda": "7613000",
-            "netIncome": "3863000"
+            "netIncome": "3863000",
+            "reportedDate": "2009-10-27"
         },
         {
             "fiscalDateEnding": "2009-06-30",
@@ -1904,7 +2000,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "3778000",
             "ebitda": "4788000",
-            "netIncome": "2358000"
+            "netIncome": "2358000",
+            "reportedDate": "2009-08-05"
         },
         {
             "fiscalDateEnding": "2009-03-31",
@@ -1932,7 +2029,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "465000",
             "ebitda": "1420000",
-            "netIncome": "1231000"
+            "netIncome": "1231000",
+            "reportedDate": "2009-04-29"
         },
         {
             "fiscalDateEnding": "2008-12-31",
@@ -1942,7 +2040,7 @@
             "costOfRevenue": "104473000",
             "costofGoodsAndServicesSold": "104473000",
             "operatingIncome": "7274000",
-            "sellingGeneralAndAdministrative": "7857000",
+            "sellingGeneralAndAdministrative": "3565000",
             "researchAndDevelopment": "8961000",
             "operatingExpenses": "16818000",
             "investmentIncomeNet": "None",
@@ -1960,7 +2058,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "7428000",
             "ebitda": "8304000",
-            "netIncome": "5346000"
+            "netIncome": "5346000",
+            "reportedDate": "2009-01-28"
         },
         {
             "fiscalDateEnding": "2008-09-30",
@@ -1986,9 +2085,10 @@
             "interestAndDebtExpense": "None",
             "netIncomeFromContinuingOperations": "None",
             "comprehensiveIncomeNetOfTax": "None",
-            "ebit": "11028000",
-            "ebitda": "11840000",
-            "netIncome": "7172000"
+            "ebit": "11840000",
+            "ebitda": "12652000",
+            "netIncome": "7172000",
+            "reportedDate": "2008-10-29"
         },
         {
             "fiscalDateEnding": "2008-06-30",
@@ -2016,7 +2116,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "10578000",
             "ebitda": "11321000",
-            "netIncome": "6848000"
+            "netIncome": "6848000",
+            "reportedDate": "2008-08-06"
         },
         {
             "fiscalDateEnding": "2008-03-31",
@@ -2042,9 +2143,10 @@
             "interestAndDebtExpense": "None",
             "netIncomeFromContinuingOperations": "None",
             "comprehensiveIncomeNetOfTax": "None",
-            "ebit": "7487000",
-            "ebitda": "8271000",
-            "netIncome": "5024000"
+            "ebit": "8271000",
+            "ebitda": "9055000",
+            "netIncome": "5024000",
+            "reportedDate": "2008-04-29"
         },
         {
             "fiscalDateEnding": "2007-12-31",
@@ -2070,9 +2172,10 @@
             "interestAndDebtExpense": "None",
             "netIncomeFromContinuingOperations": "None",
             "comprehensiveIncomeNetOfTax": "None",
-            "ebit": "11636000",
-            "ebitda": "12236000",
-            "netIncome": "7740000"
+            "ebit": "12236000",
+            "ebitda": "12836000",
+            "netIncome": "7740000",
+            "reportedDate": "2008-01-30"
         },
         {
             "fiscalDateEnding": "2007-09-30",
@@ -2098,9 +2201,10 @@
             "interestAndDebtExpense": "None",
             "netIncomeFromContinuingOperations": "None",
             "comprehensiveIncomeNetOfTax": "None",
-            "ebit": "8649000",
-            "ebitda": "9186000",
-            "netIncome": "5807000"
+            "ebit": "9186000",
+            "ebitda": "9723000",
+            "netIncome": "5807000",
+            "reportedDate": "2007-10-31"
         },
         {
             "fiscalDateEnding": "2007-06-30",
@@ -2128,7 +2232,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "8112000",
             "ebitda": "8573000",
-            "netIncome": "5501000"
+            "netIncome": "5501000",
+            "reportedDate": "2007-08-07"
         },
         {
             "fiscalDateEnding": "2007-03-31",
@@ -2154,9 +2259,10 @@
             "interestAndDebtExpense": "None",
             "netIncomeFromContinuingOperations": "None",
             "comprehensiveIncomeNetOfTax": "None",
-            "ebit": "5729000",
-            "ebitda": "6161000",
-            "netIncome": "4071000"
+            "ebit": "6161000",
+            "ebitda": "6593000",
+            "netIncome": "4071000",
+            "reportedDate": "2007-05-09"
         },
         {
             "fiscalDateEnding": "2006-12-31",
@@ -2184,7 +2290,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "7424000",
             "ebitda": "7825000",
-            "netIncome": "4958000"
+            "netIncome": "4958000",
+            "reportedDate": null
         },
         {
             "fiscalDateEnding": "2006-09-30",
@@ -2212,7 +2319,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "8208000",
             "ebitda": "8554000",
-            "netIncome": "4809000"
+            "netIncome": "4809000",
+            "reportedDate": null
         },
         {
             "fiscalDateEnding": "2006-06-30",
@@ -2224,7 +2332,7 @@
             "operatingIncome": "-191969000",
             "sellingGeneralAndAdministrative": "9022000",
             "researchAndDevelopment": "4501000",
-            "operatingExpenses": "-274918000",
+            "operatingExpenses": "82949000",
             "investmentIncomeNet": "None",
             "netInterestIncome": "None",
             "interestIncome": "None",
@@ -2233,42 +2341,15 @@
             "otherNonOperatingIncome": "None",
             "depreciation": "None",
             "depreciationAndAmortization": "None",
-            "incomeBeforeTax": "10046000",
+            "incomeBeforeTax": "4968000",
             "incomeTaxExpense": "-196937000",
             "interestAndDebtExpense": "None",
             "netIncomeFromContinuingOperations": "None",
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "None",
             "ebitda": "-191969000",
-            "netIncome": "4968000"
-        },
-        {
-            "fiscalDateEnding": "2006-03-31",
-            "reportedCurrency": "USD",
-            "grossProfit": "82950000",
-            "totalRevenue": "82950000",
-            "costOfRevenue": "None",
-            "costofGoodsAndServicesSold": "None",
-            "operatingIncome": "82950000",
-            "sellingGeneralAndAdministrative": "8450000",
-            "researchAndDevelopment": "4412000",
-            "operatingExpenses": "None",
-            "investmentIncomeNet": "None",
-            "netInterestIncome": "None",
-            "interestIncome": "None",
-            "interestExpense": "334000",
-            "nonInterestIncome": "None",
-            "otherNonOperatingIncome": "None",
-            "depreciation": "None",
-            "depreciationAndAmortization": "None",
-            "incomeBeforeTax": "5492000",
-            "incomeTaxExpense": "77982000",
-            "interestAndDebtExpense": "None",
-            "netIncomeFromContinuingOperations": "None",
-            "comprehensiveIncomeNetOfTax": "None",
-            "ebit": "None",
-            "ebitda": "82950000",
-            "netIncome": "4968000"
+            "netIncome": "4968000",
+            "reportedDate": null
         }
     ]
 }

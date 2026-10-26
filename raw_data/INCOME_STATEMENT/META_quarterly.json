@@ -3,6 +3,64 @@
     "period": "quarterly",
     "reports": [
         {
+            "fiscalDateEnding": "2026-09-30",
+            "reportedCurrency": "USD",
+            "grossProfit": "51232000000",
+            "totalRevenue": "64601000000",
+            "costOfRevenue": "13369000000",
+            "costofGoodsAndServicesSold": "13369000000",
+            "operatingIncome": "12988000000",
+            "sellingGeneralAndAdministrative": "14857000000",
+            "researchAndDevelopment": "20054000000",
+            "operatingExpenses": "38244000000",
+            "investmentIncomeNet": "None",
+            "netInterestIncome": "None",
+            "interestIncome": "None",
+            "interestExpense": "13000000",
+            "nonInterestIncome": "None",
+            "otherNonOperatingIncome": "None",
+            "depreciation": "None",
+            "depreciationAndAmortization": "7154000000",
+            "incomeBeforeTax": "13001000000",
+            "incomeTaxExpense": "3141000000",
+            "interestAndDebtExpense": "None",
+            "netIncomeFromContinuingOperations": "None",
+            "comprehensiveIncomeNetOfTax": "None",
+            "ebit": "13001000000",
+            "ebitda": "20155000000",
+            "netIncome": "9860000000",
+            "reportedDate": "2026-10-21"
+        },
+        {
+            "fiscalDateEnding": "2026-06-30",
+            "reportedCurrency": "USD",
+            "grossProfit": "49471000000",
+            "totalRevenue": "60801000000",
+            "costOfRevenue": "11330000000",
+            "costofGoodsAndServicesSold": "11330000000",
+            "operatingIncome": "18775000000",
+            "sellingGeneralAndAdministrative": "5609000000",
+            "researchAndDevelopment": "21656000000",
+            "operatingExpenses": "30696000000",
+            "investmentIncomeNet": "None",
+            "netInterestIncome": "76000000",
+            "interestIncome": "859000000",
+            "interestExpense": "783000000",
+            "nonInterestIncome": "None",
+            "otherNonOperatingIncome": "None",
+            "depreciation": "None",
+            "depreciationAndAmortization": "6356000000",
+            "incomeBeforeTax": "18756000000",
+            "incomeTaxExpense": "2908000000",
+            "interestAndDebtExpense": "None",
+            "netIncomeFromContinuingOperations": "15848000000",
+            "comprehensiveIncomeNetOfTax": "None",
+            "ebit": "18756000000",
+            "ebitda": "25112000000",
+            "netIncome": "15848000000",
+            "reportedDate": "2026-07-29"
+        },
+        {
             "fiscalDateEnding": "2026-03-31",
             "reportedCurrency": "USD",
             "grossProfit": "46093000000",
@@ -28,7 +86,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "23992000000",
             "ebitda": "29991000000",
-            "netIncome": "26773000000"
+            "netIncome": "26773000000",
+            "reportedDate": "2026-04-29"
         },
         {
             "fiscalDateEnding": "2025-12-31",
@@ -56,7 +115,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "26061000000",
             "ebitda": "31472000000",
-            "netIncome": "22768000000"
+            "netIncome": "22768000000",
+            "reportedDate": "2026-01-28"
         },
         {
             "fiscalDateEnding": "2025-09-30",
@@ -84,7 +144,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "21890000000",
             "ebitda": "26853000000",
-            "netIncome": "2709000000"
+            "netIncome": "2709000000",
+            "reportedDate": "2025-10-29"
         },
         {
             "fiscalDateEnding": "2025-06-30",
@@ -112,7 +173,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "20775000000",
             "ebitda": "25117000000",
-            "netIncome": "18337000000"
+            "netIncome": "18337000000",
+            "reportedDate": "2025-07-30"
         },
         {
             "fiscalDateEnding": "2025-03-31",
@@ -140,7 +202,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "18622000000",
             "ebitda": "22522000000",
-            "netIncome": "16644000000"
+            "netIncome": "16644000000",
+            "reportedDate": "2025-04-30"
         },
         {
             "fiscalDateEnding": "2024-12-31",
@@ -168,7 +231,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "23803000000",
             "ebitda": "28263000000",
-            "netIncome": "20838000000"
+            "netIncome": "20838000000",
+            "reportedDate": "2025-01-29"
         },
         {
             "fiscalDateEnding": "2024-09-30",
@@ -196,7 +260,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "18030000000",
             "ebitda": "22057000000",
-            "netIncome": "15688000000"
+            "netIncome": "15688000000",
+            "reportedDate": "2024-10-30"
         },
         {
             "fiscalDateEnding": "2024-06-30",
@@ -224,7 +289,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "15234000000",
             "ebitda": "18871000000",
-            "netIncome": "13465000000"
+            "netIncome": "13465000000",
+            "reportedDate": "2024-07-31"
         },
         {
             "fiscalDateEnding": "2024-03-31",
@@ -252,7 +318,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "14310000000",
             "ebitda": "17684000000",
-            "netIncome": "12369000000"
+            "netIncome": "12369000000",
+            "reportedDate": "2024-04-24"
         },
         {
             "fiscalDateEnding": "2023-12-31",
@@ -280,7 +347,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "16384000000",
             "ebitda": "19556000000",
-            "netIncome": "14017000000"
+            "netIncome": "14017000000",
+            "reportedDate": "2024-02-01"
         },
         {
             "fiscalDateEnding": "2023-09-30",
@@ -308,7 +376,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "13748000000",
             "ebitda": "16607000000",
-            "netIncome": "11583000000"
+            "netIncome": "11583000000",
+            "reportedDate": "2023-10-25"
         },
         {
             "fiscalDateEnding": "2023-06-30",
@@ -336,7 +405,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "9392000000",
             "ebitda": "12015000000",
-            "netIncome": "7788000000"
+            "netIncome": "7788000000",
+            "reportedDate": "2023-07-26"
         },
         {
             "fiscalDateEnding": "2023-03-31",
@@ -364,7 +434,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "7227000000",
             "ebitda": "9751000000",
-            "netIncome": "5709000000"
+            "netIncome": "5709000000",
+            "reportedDate": "2023-04-26"
         },
         {
             "fiscalDateEnding": "2022-12-31",
@@ -392,7 +463,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "6399000000",
             "ebitda": "8775000000",
-            "netIncome": "4652000000"
+            "netIncome": "4652000000",
+            "reportedDate": "2023-02-01"
         },
         {
             "fiscalDateEnding": "2022-09-30",
@@ -420,7 +492,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "5664000000",
             "ebitda": "7839000000",
-            "netIncome": "4395000000"
+            "netIncome": "4395000000",
+            "reportedDate": "2022-10-26"
         },
         {
             "fiscalDateEnding": "2022-06-30",
@@ -448,7 +521,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "8358000000",
             "ebitda": "10337000000",
-            "netIncome": "6687000000"
+            "netIncome": "6687000000",
+            "reportedDate": "2022-07-27"
         },
         {
             "fiscalDateEnding": "2022-03-31",
@@ -476,7 +550,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "8524000000",
             "ebitda": "10680000000",
-            "netIncome": "7465000000"
+            "netIncome": "7465000000",
+            "reportedDate": "2022-04-27"
         },
         {
             "fiscalDateEnding": "2021-12-31",
@@ -504,7 +579,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "12585000000",
             "ebitda": "14599000000",
-            "netIncome": "10285000000"
+            "netIncome": "10285000000",
+            "reportedDate": "2022-02-02"
         },
         {
             "fiscalDateEnding": "2021-09-30",
@@ -532,7 +608,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "10423000000",
             "ebitda": "12418000000",
-            "netIncome": "9194000000"
+            "netIncome": "9194000000",
+            "reportedDate": "2021-10-25"
         },
         {
             "fiscalDateEnding": "2021-06-30",
@@ -560,7 +637,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "12367000000",
             "ebitda": "14352000000",
-            "netIncome": "10394000000"
+            "netIncome": "10394000000",
+            "reportedDate": "2021-07-28"
         },
         {
             "fiscalDateEnding": "2021-03-31",
@@ -588,7 +666,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "11378000000",
             "ebitda": "13350000000",
-            "netIncome": "9497000000"
+            "netIncome": "9497000000",
+            "reportedDate": "2021-04-28"
         },
         {
             "fiscalDateEnding": "2020-12-31",
@@ -616,7 +695,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "12775000000",
             "ebitda": "14638000000",
-            "netIncome": "11219000000"
+            "netIncome": "11219000000",
+            "reportedDate": "2021-01-27"
         },
         {
             "fiscalDateEnding": "2020-09-30",
@@ -644,7 +724,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "8040000000",
             "ebitda": "9738000000",
-            "netIncome": "7846000000"
+            "netIncome": "7846000000",
+            "reportedDate": "2020-10-29"
         },
         {
             "fiscalDateEnding": "2020-06-30",
@@ -672,7 +753,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "5963000000",
             "ebitda": "7667000000",
-            "netIncome": "5178000000"
+            "netIncome": "5178000000",
+            "reportedDate": "2020-07-30"
         },
         {
             "fiscalDateEnding": "2020-03-31",
@@ -700,7 +782,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "5893000000",
             "ebitda": "7490000000",
-            "netIncome": "4902000000"
+            "netIncome": "4902000000",
+            "reportedDate": "2020-04-29"
         },
         {
             "fiscalDateEnding": "2019-12-31",
@@ -728,7 +811,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "8858000000",
             "ebitda": "10326000000",
-            "netIncome": "7349000000"
+            "netIncome": "7349000000",
+            "reportedDate": "2020-01-29"
         },
         {
             "fiscalDateEnding": "2019-09-30",
@@ -756,7 +840,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "7185000000",
             "ebitda": "8601000000",
-            "netIncome": "6091000000"
+            "netIncome": "6091000000",
+            "reportedDate": "2019-10-30"
         },
         {
             "fiscalDateEnding": "2019-06-30",
@@ -784,7 +869,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "4626000000",
             "ebitda": "6128000000",
-            "netIncome": "2616000000"
+            "netIncome": "2616000000",
+            "reportedDate": "2019-07-24"
         },
         {
             "fiscalDateEnding": "2019-03-31",
@@ -812,7 +898,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "3317000000",
             "ebitda": "4672000000",
-            "netIncome": "2429000000"
+            "netIncome": "2429000000",
+            "reportedDate": "2019-04-24"
         },
         {
             "fiscalDateEnding": "2018-12-31",
@@ -840,7 +927,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "7820000000",
             "ebitda": "9045000000",
-            "netIncome": "6882000000"
+            "netIncome": "6882000000",
+            "reportedDate": "2019-01-30"
         },
         {
             "fiscalDateEnding": "2018-09-30",
@@ -868,7 +956,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "5781000000",
             "ebitda": "6888000000",
-            "netIncome": "5137000000"
+            "netIncome": "5137000000",
+            "reportedDate": "2018-10-30"
         },
         {
             "fiscalDateEnding": "2018-06-30",
@@ -896,7 +985,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "5863000000",
             "ebitda": "6897000000",
-            "netIncome": "5106000000"
+            "netIncome": "5106000000",
+            "reportedDate": "2018-07-25"
         },
         {
             "fiscalDateEnding": "2018-03-31",
@@ -924,7 +1014,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "5449000000",
             "ebitda": "6398000000",
-            "netIncome": "4988000000"
+            "netIncome": "4988000000",
+            "reportedDate": "2018-04-25"
         },
         {
             "fiscalDateEnding": "2017-12-31",
@@ -952,7 +1043,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "7352000000",
             "ebitda": "8205000000",
-            "netIncome": "4268000000"
+            "netIncome": "4268000000",
+            "reportedDate": "2018-01-31"
         },
         {
             "fiscalDateEnding": "2017-09-30",
@@ -980,7 +1072,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "5122000000",
             "ebitda": "5895000000",
-            "netIncome": "4707000000"
+            "netIncome": "4707000000",
+            "reportedDate": "2017-11-01"
         },
         {
             "fiscalDateEnding": "2017-06-30",
@@ -1008,7 +1101,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "4401000000",
             "ebitda": "5129000000",
-            "netIncome": "3894000000"
+            "netIncome": "3894000000",
+            "reportedDate": "2017-07-26"
         },
         {
             "fiscalDateEnding": "2017-03-31",
@@ -1036,7 +1130,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "3327000000",
             "ebitda": "3998000000",
-            "netIncome": "3064000000"
+            "netIncome": "3064000000",
+            "reportedDate": "2017-05-03"
         },
         {
             "fiscalDateEnding": "2016-12-31",
@@ -1064,7 +1159,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "4566000000",
             "ebitda": "5180000000",
-            "netIncome": "3568000000"
+            "netIncome": "3568000000",
+            "reportedDate": "2017-02-01"
         },
         {
             "fiscalDateEnding": "2016-09-30",
@@ -1092,7 +1188,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "3122000000",
             "ebitda": "3713000000",
-            "netIncome": "2379000000"
+            "netIncome": "2379000000",
+            "reportedDate": "2016-11-02"
         },
         {
             "fiscalDateEnding": "2016-06-30",
@@ -1120,7 +1217,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "2746000000",
             "ebitda": "3331000000",
-            "netIncome": "2055000000"
+            "netIncome": "2055000000",
+            "reportedDate": "2016-07-27"
         },
         {
             "fiscalDateEnding": "2016-03-31",
@@ -1148,7 +1246,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "2009000000",
             "ebitda": "2561000000",
-            "netIncome": "1510000000"
+            "netIncome": "1510000000",
+            "reportedDate": "2016-04-27"
         },
         {
             "fiscalDateEnding": "2015-12-31",
@@ -1176,7 +1275,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "2560000000",
             "ebitda": "3103000000",
-            "netIncome": "1562000000"
+            "netIncome": "1562000000",
+            "reportedDate": "2016-01-27"
         },
         {
             "fiscalDateEnding": "2015-09-30",
@@ -1204,7 +1304,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "1459000000",
             "ebitda": "1945000000",
-            "netIncome": "896000000"
+            "netIncome": "896000000",
+            "reportedDate": "2015-11-04"
         },
         {
             "fiscalDateEnding": "2015-06-30",
@@ -1232,7 +1333,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "1273000000",
             "ebitda": "1732000000",
-            "netIncome": "719000000"
+            "netIncome": "719000000",
+            "reportedDate": "2015-07-29"
         },
         {
             "fiscalDateEnding": "2015-03-31",
@@ -1260,7 +1362,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "933000000",
             "ebitda": "1390000000",
-            "netIncome": "512000000"
+            "netIncome": "512000000",
+            "reportedDate": "2015-04-22"
         },
         {
             "fiscalDateEnding": "2014-12-31",
@@ -1288,7 +1391,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "1133000000",
             "ebitda": "1566000000",
-            "netIncome": "701000000"
+            "netIncome": "701000000",
+            "reportedDate": "2015-01-28"
         },
         {
             "fiscalDateEnding": "2014-09-30",
@@ -1316,7 +1420,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "1397000000",
             "ebitda": "1686000000",
-            "netIncome": "806000000"
+            "netIncome": "806000000",
+            "reportedDate": "2014-10-28"
         },
         {
             "fiscalDateEnding": "2014-06-30",
@@ -1344,7 +1449,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "1390000000",
             "ebitda": "1647000000",
-            "netIncome": "791000000"
+            "netIncome": "791000000",
+            "reportedDate": "2014-07-23"
         },
         {
             "fiscalDateEnding": "2014-03-31",
@@ -1372,7 +1478,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "1075000000",
             "ebitda": "1339000000",
-            "netIncome": "642000000"
+            "netIncome": "642000000",
+            "reportedDate": "2014-04-23"
         },
         {
             "fiscalDateEnding": "2013-12-31",
@@ -1400,7 +1507,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "1133000000",
             "ebitda": "1407000000",
-            "netIncome": "523000000"
+            "netIncome": "523000000",
+            "reportedDate": "2014-01-29"
         },
         {
             "fiscalDateEnding": "2013-09-30",
@@ -1428,7 +1536,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "736000000",
             "ebitda": "1010000000",
-            "netIncome": "425000000"
+            "netIncome": "425000000",
+            "reportedDate": "2013-10-30"
         },
         {
             "fiscalDateEnding": "2013-06-30",
@@ -1456,7 +1565,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "562000000",
             "ebitda": "792000000",
-            "netIncome": "333000000"
+            "netIncome": "333000000",
+            "reportedDate": "2013-07-24"
         },
         {
             "fiscalDateEnding": "2013-03-31",
@@ -1484,7 +1594,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "373000000",
             "ebitda": "614000000",
-            "netIncome": "219000000"
+            "netIncome": "219000000",
+            "reportedDate": "2013-05-01"
         },
         {
             "fiscalDateEnding": "2012-12-31",
@@ -1512,7 +1623,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "523000000",
             "ebitda": "747000000",
-            "netIncome": "64000000"
+            "netIncome": "64000000",
+            "reportedDate": "2013-01-30"
         },
         {
             "fiscalDateEnding": "2012-09-30",
@@ -1540,7 +1652,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "377000000",
             "ebitda": "553000000",
-            "netIncome": "-59000000"
+            "netIncome": "-59000000",
+            "reportedDate": "2012-10-23"
         },
         {
             "fiscalDateEnding": "2012-06-30",
@@ -1568,7 +1681,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "-743000000",
             "ebitda": "-604000000",
-            "netIncome": "-157000000"
+            "netIncome": "-157000000",
+            "reportedDate": "2012-07-26"
         },
         {
             "fiscalDateEnding": "2012-03-31",
@@ -1596,7 +1710,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "381000000",
             "ebitda": "491000000",
-            "netIncome": "205000000"
+            "netIncome": "205000000",
+            "reportedDate": "2012-05-30"
         },
         {
             "fiscalDateEnding": "2011-12-31",
@@ -1624,7 +1739,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "547000000",
             "ebitda": "650000000",
-            "netIncome": "302000000"
+            "netIncome": "302000000",
+            "reportedDate": null
         },
         {
             "fiscalDateEnding": "2011-09-30",
@@ -1652,7 +1768,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "414000000",
             "ebitda": "511000000",
-            "netIncome": "227000000"
+            "netIncome": "227000000",
+            "reportedDate": null
         },
         {
             "fiscalDateEnding": "2011-06-30",
@@ -1680,7 +1797,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "407000000",
             "ebitda": "479000000",
-            "netIncome": "240000000"
+            "netIncome": "240000000",
+            "reportedDate": null
         },
         {
             "fiscalDateEnding": "2011-03-31",
@@ -1708,7 +1826,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "388000000",
             "ebitda": "439000000",
-            "netIncome": "233000000"
+            "netIncome": "233000000",
+            "reportedDate": null
         },
         {
             "fiscalDateEnding": "2010-12-31",
@@ -1736,7 +1855,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "435000000",
             "ebitda": "None",
-            "netIncome": "251000000"
+            "netIncome": "251000000",
+            "reportedDate": null
         },
         {
             "fiscalDateEnding": "2010-09-30",
@@ -1764,7 +1884,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "216000000",
             "ebitda": "None",
-            "netIncome": "131000000"
+            "netIncome": "131000000",
+            "reportedDate": null
         },
         {
             "fiscalDateEnding": "2010-06-30",
@@ -1792,7 +1913,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "219000000",
             "ebitda": "None",
-            "netIncome": "129000000"
+            "netIncome": "129000000",
+            "reportedDate": null
         },
         {
             "fiscalDateEnding": "2010-03-31",
@@ -1820,7 +1942,8 @@
             "comprehensiveIncomeNetOfTax": "None",
             "ebit": "162000000",
             "ebitda": "None",
-            "netIncome": "95000000"
+            "netIncome": "95000000",
+            "reportedDate": null
         }
     ]
 }

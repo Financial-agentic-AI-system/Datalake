@@ -3,6 +3,88 @@
     "period": "quarterly",
     "reports": [
         {
+            "fiscalDateEnding": "2026-07-31",
+            "reportedCurrency": "USD",
+            "totalAssets": "320272000000",
+            "totalCurrentAssets": "197412000000",
+            "cashAndCashEquivalentsAtCarryingValue": "22443000000",
+            "cashAndShortTermInvestments": "22443000000",
+            "inventory": "31575000000",
+            "currentNetReceivables": "63059000000",
+            "totalNonCurrentAssets": "122860000000",
+            "propertyPlantEquipment": "None",
+            "accumulatedDepreciationAmortizationPPE": "None",
+            "intangibleAssets": "2998000000",
+            "intangibleAssetsExcludingGoodwill": "2998000000",
+            "goodwill": "21125000000",
+            "investments": "None",
+            "longTermInvestments": "51157000000",
+            "shortTermInvestments": "76926000000",
+            "otherCurrentAssets": "3409000000",
+            "otherNonCurrentAssets": "None",
+            "totalLiabilities": "91288000000",
+            "totalCurrentLiabilities": "43019000000",
+            "currentAccountsPayable": "15059000000",
+            "deferredRevenue": "None",
+            "currentDebt": "None",
+            "shortTermDebt": "1509000000",
+            "totalNonCurrentLiabilities": "48269000000",
+            "capitalLeaseObligations": "4985000000",
+            "longTermDebt": "32366000000",
+            "currentLongTermDebt": "1000000000",
+            "longTermDebtNoncurrent": "None",
+            "shortLongTermDebtTotal": "38860000000",
+            "otherCurrentLiabilities": "21835000000",
+            "otherNonCurrentLiabilities": "1901000000",
+            "totalShareholderEquity": "228984000000",
+            "treasuryStock": "None",
+            "retainedEarnings": "219157000000",
+            "commonStock": "24000000",
+            "commonStockSharesOutstanding": "24285000000",
+            "reportedDate": "2026-08-26"
+        },
+        {
+            "fiscalDateEnding": "2026-04-30",
+            "reportedCurrency": "USD",
+            "totalAssets": "259474000000",
+            "totalCurrentAssets": "150995000000",
+            "cashAndCashEquivalentsAtCarryingValue": "13237000000",
+            "cashAndShortTermInvestments": "13237000000",
+            "inventory": "25797000000",
+            "currentNetReceivables": "40710000000",
+            "totalNonCurrentAssets": "108479000000",
+            "propertyPlantEquipment": "None",
+            "accumulatedDepreciationAmortizationPPE": "None",
+            "intangibleAssets": "3120000000",
+            "intangibleAssetsExcludingGoodwill": "3120000000",
+            "goodwill": "20894000000",
+            "investments": "None",
+            "longTermInvestments": "43364000000",
+            "shortTermInvestments": "67335000000",
+            "otherCurrentAssets": "3916000000",
+            "otherNonCurrentAssets": "None",
+            "totalLiabilities": "64000000000",
+            "totalCurrentLiabilities": "43884000000",
+            "currentAccountsPayable": "13097000000",
+            "deferredRevenue": "None",
+            "currentDebt": "None",
+            "shortTermDebt": "1466000000",
+            "totalNonCurrentLiabilities": "20116000000",
+            "capitalLeaseObligations": "3878000000",
+            "longTermDebt": "7470000000",
+            "currentLongTermDebt": "1000000000",
+            "longTermDebtNoncurrent": "None",
+            "shortLongTermDebtTotal": "12814000000",
+            "otherCurrentLiabilities": "16969000000",
+            "otherNonCurrentLiabilities": "737000000",
+            "totalShareholderEquity": "195474000000",
+            "treasuryStock": "None",
+            "retainedEarnings": "185038000000",
+            "commonStock": "24000000",
+            "commonStockSharesOutstanding": "24391000000",
+            "reportedDate": "2026-05-20"
+        },
+        {
             "fiscalDateEnding": "2026-01-31",
             "reportedCurrency": "USD",
             "totalAssets": "206803000000",
@@ -40,7 +122,8 @@
             "treasuryStock": "None",
             "retainedEarnings": "146973000000",
             "commonStock": "24000000",
-            "commonStockSharesOutstanding": "24432000000"
+            "commonStockSharesOutstanding": "24432000000",
+            "reportedDate": "2026-02-25"
         },
         {
             "fiscalDateEnding": "2025-10-31",
@@ -80,7 +163,8 @@
             "treasuryStock": "None",
             "retainedEarnings": "107908000000",
             "commonStock": "24000000",
-            "commonStockSharesOutstanding": "24483000000"
+            "commonStockSharesOutstanding": "24483000000",
+            "reportedDate": "2025-11-19"
         },
         {
             "fiscalDateEnding": "2025-07-31",
@@ -120,7 +204,8 @@
             "treasuryStock": "None",
             "retainedEarnings": "88737000000",
             "commonStock": "24000000",
-            "commonStockSharesOutstanding": "24532000000"
+            "commonStockSharesOutstanding": "24532000000",
+            "reportedDate": "2025-08-27"
         },
         {
             "fiscalDateEnding": "2025-04-30",
@@ -160,7 +245,8 @@
             "treasuryStock": "None",
             "retainedEarnings": "72158000000",
             "commonStock": "24000000",
-            "commonStockSharesOutstanding": "24611000000"
+            "commonStockSharesOutstanding": "24611000000",
+            "reportedDate": "2025-05-28"
         },
         {
             "fiscalDateEnding": "2025-01-31",
@@ -200,7 +286,8 @@
             "treasuryStock": "None",
             "retainedEarnings": "68038000000",
             "commonStock": "24000000",
-            "commonStockSharesOutstanding": "24706000000"
+            "commonStockSharesOutstanding": "24706000000",
+            "reportedDate": "2025-02-26"
         },
         {
             "fiscalDateEnding": "2024-10-31",
@@ -240,7 +327,8 @@
             "treasuryStock": "None",
             "retainedEarnings": "53950000000",
             "commonStock": "25000000",
-            "commonStockSharesOutstanding": "24774000000"
+            "commonStockSharesOutstanding": "24774000000",
+            "reportedDate": "2024-11-20"
         },
         {
             "fiscalDateEnding": "2024-07-31",
@@ -280,7 +368,8 @@
             "treasuryStock": "None",
             "retainedEarnings": "45961000000",
             "commonStock": "25000000",
-            "commonStockSharesOutstanding": "24848000000"
+            "commonStockSharesOutstanding": "24848000000",
+            "reportedDate": "2024-08-28"
         },
         {
             "fiscalDateEnding": "2024-04-30",
@@ -320,7 +409,8 @@
             "treasuryStock": "None",
             "retainedEarnings": "36598000000",
             "commonStock": "2000000",
-            "commonStockSharesOutstanding": "24890000000"
+            "commonStockSharesOutstanding": "24890000000",
+            "reportedDate": "2024-05-22"
         },
         {
             "fiscalDateEnding": "2024-01-31",
@@ -360,7 +450,8 @@
             "treasuryStock": "None",
             "retainedEarnings": "29817000000",
             "commonStock": "2000000",
-            "commonStockSharesOutstanding": "24900000000"
+            "commonStockSharesOutstanding": "24900000000",
+            "reportedDate": "2024-02-21"
         },
         {
             "fiscalDateEnding": "2023-10-31",
@@ -400,7 +491,8 @@
             "treasuryStock": "None",
             "retainedEarnings": "20360000000",
             "commonStock": "2000000",
-            "commonStockSharesOutstanding": "24940000000"
+            "commonStockSharesOutstanding": "24940000000",
+            "reportedDate": "2023-11-21"
         },
         {
             "fiscalDateEnding": "2023-07-31",
@@ -440,7 +532,8 @@
             "treasuryStock": "None",
             "retainedEarnings": "14921000000",
             "commonStock": "2000000",
-            "commonStockSharesOutstanding": "24990000000"
+            "commonStockSharesOutstanding": "24990000000",
+            "reportedDate": "2023-08-23"
         },
         {
             "fiscalDateEnding": "2023-04-30",
@@ -480,7 +573,8 @@
             "treasuryStock": "None",
             "retainedEarnings": "12115000000",
             "commonStock": "2000000",
-            "commonStockSharesOutstanding": "24900000000"
+            "commonStockSharesOutstanding": "24900000000",
+            "reportedDate": "2023-05-24"
         },
         {
             "fiscalDateEnding": "2023-01-31",
@@ -520,7 +614,8 @@
             "treasuryStock": "None",
             "retainedEarnings": "10171000000",
             "commonStock": "2000000",
-            "commonStockSharesOutstanding": "24770000000"
+            "commonStockSharesOutstanding": "24770000000",
+            "reportedDate": "2023-02-22"
         },
         {
             "fiscalDateEnding": "2022-10-31",
@@ -560,7 +655,8 @@
             "treasuryStock": "None",
             "retainedEarnings": "9905000000",
             "commonStock": "2000000",
-            "commonStockSharesOutstanding": "24990000000"
+            "commonStockSharesOutstanding": "24990000000",
+            "reportedDate": "2022-11-16"
         },
         {
             "fiscalDateEnding": "2022-07-31",
@@ -600,7 +696,8 @@
             "treasuryStock": "None",
             "retainedEarnings": "12971000000",
             "commonStock": "2000000",
-            "commonStockSharesOutstanding": "25160000000"
+            "commonStockSharesOutstanding": "25160000000",
+            "reportedDate": "2022-08-24"
         },
         {
             "fiscalDateEnding": "2022-04-30",
@@ -627,7 +724,7 @@
             "currentAccountsPayable": "1999000000",
             "deferredRevenue": "None",
             "currentDebt": "None",
-            "shortTermDebt": "None",
+            "shortTermDebt": "147000000",
             "totalNonCurrentLiabilities": "13330000000",
             "capitalLeaseObligations": "752000000",
             "longTermDebt": "10947000000",
@@ -640,7 +737,8 @@
             "treasuryStock": "None",
             "retainedEarnings": "15758000000",
             "commonStock": "3000000",
-            "commonStockSharesOutstanding": "25370000000"
+            "commonStockSharesOutstanding": "25370000000",
+            "reportedDate": "2022-05-25"
         },
         {
             "fiscalDateEnding": "2022-01-31",
@@ -680,7 +778,8 @@
             "treasuryStock": "None",
             "retainedEarnings": "16235000000",
             "commonStock": "3000000",
-            "commonStockSharesOutstanding": "25450000000"
+            "commonStockSharesOutstanding": "25450000000",
+            "reportedDate": "2022-02-16"
         },
         {
             "fiscalDateEnding": "2021-10-31",
@@ -720,7 +819,8 @@
             "treasuryStock": "-12038000000",
             "retainedEarnings": "25359000000",
             "commonStock": "3000000",
-            "commonStockSharesOutstanding": "25380000000"
+            "commonStockSharesOutstanding": "25380000000",
+            "reportedDate": "2021-11-17"
         },
         {
             "fiscalDateEnding": "2021-07-31",
@@ -760,7 +860,8 @@
             "treasuryStock": "-11604000000",
             "retainedEarnings": "22995000000",
             "commonStock": "3000000",
-            "commonStockSharesOutstanding": "25320000000"
+            "commonStockSharesOutstanding": "25320000000",
+            "reportedDate": "2021-08-18"
         },
         {
             "fiscalDateEnding": "2021-04-30",
@@ -800,7 +901,8 @@
             "treasuryStock": "-11242000000",
             "retainedEarnings": "20721000000",
             "commonStock": "1000000",
-            "commonStockSharesOutstanding": "25280000000"
+            "commonStockSharesOutstanding": "25280000000",
+            "reportedDate": "2021-05-26"
         },
         {
             "fiscalDateEnding": "2021-01-31",
@@ -840,7 +942,8 @@
             "treasuryStock": "-10756000000",
             "retainedEarnings": "18908000000",
             "commonStock": "1000000",
-            "commonStockSharesOutstanding": "25240000000"
+            "commonStockSharesOutstanding": "25240000000",
+            "reportedDate": "2021-02-24"
         },
         {
             "fiscalDateEnding": "2020-10-31",
@@ -880,7 +983,8 @@
             "treasuryStock": "-10530000000",
             "retainedEarnings": "17550000000",
             "commonStock": "1000000",
-            "commonStockSharesOutstanding": "25200000000"
+            "commonStockSharesOutstanding": "25200000000",
+            "reportedDate": "2020-11-18"
         },
         {
             "fiscalDateEnding": "2020-07-31",
@@ -920,7 +1024,8 @@
             "treasuryStock": "-10232000000",
             "retainedEarnings": "16313000000",
             "commonStock": "1000000",
-            "commonStockSharesOutstanding": "25040000000"
+            "commonStockSharesOutstanding": "25040000000",
+            "reportedDate": "2020-08-19"
         },
         {
             "fiscalDateEnding": "2020-04-30",
@@ -960,7 +1065,8 @@
             "treasuryStock": "-10036000000",
             "retainedEarnings": "15790000000",
             "commonStock": "1000000",
-            "commonStockSharesOutstanding": "24880000000"
+            "commonStockSharesOutstanding": "24880000000",
+            "reportedDate": "2020-05-21"
         },
         {
             "fiscalDateEnding": "2020-01-31",
@@ -1000,7 +1106,8 @@
             "treasuryStock": "-9814000000",
             "retainedEarnings": "14971000000",
             "commonStock": "1000000",
-            "commonStockSharesOutstanding": "24840000000"
+            "commonStockSharesOutstanding": "24840000000",
+            "reportedDate": "2020-02-13"
         },
         {
             "fiscalDateEnding": "2019-10-31",
@@ -1040,7 +1147,8 @@
             "treasuryStock": "-9726000000",
             "retainedEarnings": "14118000000",
             "commonStock": "1000000",
-            "commonStockSharesOutstanding": "24720000000"
+            "commonStockSharesOutstanding": "24720000000",
+            "reportedDate": "2019-11-14"
         },
         {
             "fiscalDateEnding": "2019-07-31",
@@ -1080,7 +1188,8 @@
             "treasuryStock": "-9524000000",
             "retainedEarnings": "13317000000",
             "commonStock": "1000000",
-            "commonStockSharesOutstanding": "24640000000"
+            "commonStockSharesOutstanding": "24640000000",
+            "reportedDate": "2019-08-15"
         },
         {
             "fiscalDateEnding": "2019-04-30",
@@ -1120,7 +1229,8 @@
             "treasuryStock": "-9474000000",
             "retainedEarnings": "12862000000",
             "commonStock": "1000000",
-            "commonStockSharesOutstanding": "24640000000"
+            "commonStockSharesOutstanding": "24640000000",
+            "reportedDate": "2019-05-16"
         },
         {
             "fiscalDateEnding": "2019-01-31",
@@ -1160,7 +1270,8 @@
             "treasuryStock": "-9263000000",
             "retainedEarnings": "12565000000",
             "commonStock": "1000000",
-            "commonStockSharesOutstanding": "24760000000"
+            "commonStockSharesOutstanding": "24760000000",
+            "reportedDate": "2019-02-14"
         },
         {
             "fiscalDateEnding": "2018-10-31",
@@ -1200,7 +1311,8 @@
             "treasuryStock": "-8489000000",
             "retainedEarnings": "12096000000",
             "commonStock": "1000000",
-            "commonStockSharesOutstanding": "25000000000"
+            "commonStockSharesOutstanding": "25000000000",
+            "reportedDate": "2018-11-15"
         },
         {
             "fiscalDateEnding": "2018-07-31",
@@ -1240,7 +1352,8 @@
             "treasuryStock": "-7821000000",
             "retainedEarnings": "10957000000",
             "commonStock": "1000000",
-            "commonStockSharesOutstanding": "25040000000"
+            "commonStockSharesOutstanding": "25040000000",
+            "reportedDate": "2018-08-16"
         },
         {
             "fiscalDateEnding": "2018-04-30",
@@ -1280,7 +1393,8 @@
             "treasuryStock": "-7755000000",
             "retainedEarnings": "9948000000",
             "commonStock": "1000000",
-            "commonStockSharesOutstanding": "25080000000"
+            "commonStockSharesOutstanding": "25080000000",
+            "reportedDate": "2018-05-10"
         },
         {
             "fiscalDateEnding": "2018-01-31",
@@ -1320,7 +1434,8 @@
             "treasuryStock": "-6650000000",
             "retainedEarnings": "8787000000",
             "commonStock": "1000000",
-            "commonStockSharesOutstanding": "25120000000"
+            "commonStockSharesOutstanding": "25120000000",
+            "reportedDate": "2018-02-08"
         },
         {
             "fiscalDateEnding": "2017-10-31",
@@ -1360,7 +1475,8 @@
             "treasuryStock": "-6614000000",
             "retainedEarnings": "7760000000",
             "commonStock": "1000000",
-            "commonStockSharesOutstanding": "25120000000"
+            "commonStockSharesOutstanding": "25120000000",
+            "reportedDate": "2017-11-09"
         },
         {
             "fiscalDateEnding": "2017-07-31",
@@ -1400,7 +1516,8 @@
             "treasuryStock": "-6070000000",
             "retainedEarnings": "7006000000",
             "commonStock": "1000000",
-            "commonStockSharesOutstanding": "25320000000"
+            "commonStockSharesOutstanding": "25320000000",
+            "reportedDate": "2017-08-10"
         },
         {
             "fiscalDateEnding": "2017-04-30",
@@ -1440,7 +1557,8 @@
             "treasuryStock": "-5297000000",
             "retainedEarnings": "6506000000",
             "commonStock": "1000000",
-            "commonStockSharesOutstanding": "25640000000"
+            "commonStockSharesOutstanding": "25640000000",
+            "reportedDate": "2017-05-09"
         },
         {
             "fiscalDateEnding": "2017-01-31",
@@ -1480,7 +1598,8 @@
             "treasuryStock": "-5039000000",
             "retainedEarnings": "6108000000",
             "commonStock": "1000000",
-            "commonStockSharesOutstanding": "26400000000"
+            "commonStockSharesOutstanding": "26400000000",
+            "reportedDate": "2017-02-09"
         },
         {
             "fiscalDateEnding": "2016-10-31",
@@ -1520,7 +1639,8 @@
             "treasuryStock": "-4783000000",
             "retainedEarnings": "5529000000",
             "commonStock": "1000000",
-            "commonStockSharesOutstanding": "26120000000"
+            "commonStockSharesOutstanding": "26120000000",
+            "reportedDate": "2016-11-10"
         },
         {
             "fiscalDateEnding": "2016-07-31",
@@ -1560,7 +1680,8 @@
             "treasuryStock": "-4608000000",
             "retainedEarnings": "4675000000",
             "commonStock": "1000000",
-            "commonStockSharesOutstanding": "25240000000"
+            "commonStockSharesOutstanding": "25240000000",
+            "reportedDate": "2016-08-11"
         },
         {
             "fiscalDateEnding": "2016-04-30",
@@ -1600,7 +1721,8 @@
             "treasuryStock": "-4508000000",
             "retainedEarnings": "4484000000",
             "commonStock": "1000000",
-            "commonStockSharesOutstanding": "23880000000"
+            "commonStockSharesOutstanding": "23880000000",
+            "reportedDate": "2016-05-12"
         },
         {
             "fiscalDateEnding": "2016-01-31",
@@ -1640,7 +1762,8 @@
             "treasuryStock": "-4048000000",
             "retainedEarnings": "4350000000",
             "commonStock": "1000000",
-            "commonStockSharesOutstanding": "23720000000"
+            "commonStockSharesOutstanding": "23720000000",
+            "reportedDate": "2016-02-17"
         },
         {
             "fiscalDateEnding": "2015-10-31",
@@ -1680,7 +1803,8 @@
             "treasuryStock": "-3912000000",
             "retainedEarnings": "4204000000",
             "commonStock": "1000000",
-            "commonStockSharesOutstanding": "22600000000"
+            "commonStockSharesOutstanding": "22600000000",
+            "reportedDate": "2015-11-05"
         },
         {
             "fiscalDateEnding": "2015-07-31",
@@ -1720,7 +1844,8 @@
             "treasuryStock": "-3765000000",
             "retainedEarnings": "4010000000",
             "commonStock": "1000000",
-            "commonStockSharesOutstanding": "22240000000"
+            "commonStockSharesOutstanding": "22240000000",
+            "reportedDate": "2015-08-06"
         },
         {
             "fiscalDateEnding": "2015-04-30",
@@ -1760,7 +1885,8 @@
             "treasuryStock": "-3476000000",
             "retainedEarnings": "4037000000",
             "commonStock": "1000000",
-            "commonStockSharesOutstanding": "22720000000"
+            "commonStockSharesOutstanding": "22720000000",
+            "reportedDate": "2015-05-07"
         },
         {
             "fiscalDateEnding": "2015-01-31",
@@ -1800,7 +1926,8 @@
             "treasuryStock": "-3394585000",
             "retainedEarnings": "3948877000",
             "commonStock": "754000",
-            "commonStockSharesOutstanding": "22262920000"
+            "commonStockSharesOutstanding": "22262920000",
+            "reportedDate": "2015-02-11"
         },
         {
             "fiscalDateEnding": "2014-10-31",
@@ -1840,7 +1967,8 @@
             "treasuryStock": "-3390985000",
             "retainedEarnings": "3801966000",
             "commonStock": "752000",
-            "commonStockSharesOutstanding": "22328040000"
+            "commonStockSharesOutstanding": "22328040000",
+            "reportedDate": "2014-11-06"
         },
         {
             "fiscalDateEnding": "2014-07-31",
@@ -1880,7 +2008,8 @@
             "treasuryStock": "-3058149000",
             "retainedEarnings": "3675071000",
             "commonStock": "744000",
-            "commonStockSharesOutstanding": "22822880000"
+            "commonStockSharesOutstanding": "22822880000",
+            "reportedDate": "2014-08-07"
         },
         {
             "fiscalDateEnding": "2014-04-30",
@@ -1920,7 +2049,8 @@
             "treasuryStock": "-2926789000",
             "retainedEarnings": "3594527000",
             "commonStock": "743000",
-            "commonStockSharesOutstanding": "22816880000"
+            "commonStockSharesOutstanding": "22816880000",
+            "reportedDate": "2014-05-06"
         },
         {
             "fiscalDateEnding": "2014-01-31",
@@ -1960,7 +2090,8 @@
             "treasuryStock": "-2537295000",
             "retainedEarnings": "3504742000",
             "commonStock": "732000",
-            "commonStockSharesOutstanding": "23094240000"
+            "commonStockSharesOutstanding": "23094240000",
+            "reportedDate": "2014-02-12"
         },
         {
             "fiscalDateEnding": "2013-10-31",
@@ -2000,7 +2131,8 @@
             "treasuryStock": "-2499990000",
             "retainedEarnings": "3406154000",
             "commonStock": "732000",
-            "commonStockSharesOutstanding": "23550080000"
+            "commonStockSharesOutstanding": "23550080000",
+            "reportedDate": "2013-11-07"
         },
         {
             "fiscalDateEnding": "2013-07-31",
@@ -2040,7 +2172,8 @@
             "treasuryStock": "-2269766000",
             "retainedEarnings": "3330815000",
             "commonStock": "726000",
-            "commonStockSharesOutstanding": "23680240000"
+            "commonStockSharesOutstanding": "23680240000",
+            "reportedDate": "2013-08-08"
         },
         {
             "fiscalDateEnding": "2013-04-30",
@@ -2080,7 +2213,8 @@
             "treasuryStock": "-1737025000",
             "retainedEarnings": "3277713000",
             "commonStock": "725000",
-            "commonStockSharesOutstanding": "24772080000"
+            "commonStockSharesOutstanding": "24772080000",
+            "reportedDate": "2013-05-09"
         },
         {
             "fiscalDateEnding": "2013-01-31",
@@ -2120,7 +2254,8 @@
             "treasuryStock": "-1622709000",
             "retainedEarnings": "3246088000",
             "commonStock": "720000",
-            "commonStockSharesOutstanding": "24880720000"
+            "commonStockSharesOutstanding": "24880720000",
+            "reportedDate": "2013-02-13"
         },
         {
             "fiscalDateEnding": "2012-10-31",
@@ -2160,7 +2295,8 @@
             "treasuryStock": "-1522709000",
             "retainedEarnings": "3118981000",
             "commonStock": "719000",
-            "commonStockSharesOutstanding": "25153800000"
+            "commonStockSharesOutstanding": "25153800000",
+            "reportedDate": "2012-11-08"
         },
         {
             "fiscalDateEnding": "2012-07-31",
@@ -2200,7 +2336,8 @@
             "treasuryStock": "-1509087000",
             "retainedEarnings": "2909901000",
             "commonStock": "713000",
-            "commonStockSharesOutstanding": "24925720000"
+            "commonStockSharesOutstanding": "24925720000",
+            "reportedDate": "2012-08-09"
         },
         {
             "fiscalDateEnding": "2012-04-30",
@@ -2240,7 +2377,8 @@
             "treasuryStock": "-1509088000",
             "retainedEarnings": "2790855000",
             "commonStock": "707000",
-            "commonStockSharesOutstanding": "24951440000"
+            "commonStockSharesOutstanding": "24951440000",
+            "reportedDate": "2012-05-11"
         },
         {
             "fiscalDateEnding": "2012-01-31",
@@ -2280,7 +2418,8 @@
             "treasuryStock": "-1496904000",
             "retainedEarnings": "2730418000",
             "commonStock": "700000",
-            "commonStockSharesOutstanding": "24743960000"
+            "commonStockSharesOutstanding": "24743960000",
+            "reportedDate": "2012-02-15"
         },
         {
             "fiscalDateEnding": "2011-10-31",
@@ -2320,7 +2459,8 @@
             "treasuryStock": "-1496904000",
             "retainedEarnings": "2614393000",
             "commonStock": "698000",
-            "commonStockSharesOutstanding": "24542400000"
+            "commonStockSharesOutstanding": "24542400000",
+            "reportedDate": "2011-11-10"
         },
         {
             "fiscalDateEnding": "2011-07-31",
@@ -2360,7 +2500,8 @@
             "treasuryStock": "-1487093000",
             "retainedEarnings": "2436120000",
             "commonStock": "691000",
-            "commonStockSharesOutstanding": "24557360000"
+            "commonStockSharesOutstanding": "24557360000",
+            "reportedDate": "2011-08-11"
         },
         {
             "fiscalDateEnding": "2011-04-30",
@@ -2400,7 +2541,8 @@
             "treasuryStock": "-1487079000",
             "retainedEarnings": "2284547000",
             "commonStock": "688000",
-            "commonStockSharesOutstanding": "24538960000"
+            "commonStockSharesOutstanding": "24538960000",
+            "reportedDate": "2011-05-12"
         },
         {
             "fiscalDateEnding": "2011-01-31",
@@ -2440,7 +2582,8 @@
             "treasuryStock": "-1479392000",
             "retainedEarnings": "2149328000",
             "commonStock": "677000",
-            "commonStockSharesOutstanding": "24064000000"
+            "commonStockSharesOutstanding": "24064000000",
+            "reportedDate": "2011-02-16"
         },
         {
             "fiscalDateEnding": "2010-10-31",
@@ -2480,7 +2623,8 @@
             "treasuryStock": "-1479392000",
             "retainedEarnings": "1977677000",
             "commonStock": "671000",
-            "commonStockSharesOutstanding": "23305920000"
+            "commonStockSharesOutstanding": "23305920000",
+            "reportedDate": "2010-11-11"
         },
         {
             "fiscalDateEnding": "2010-07-31",
@@ -2520,7 +2664,8 @@
             "treasuryStock": "-1473656000",
             "retainedEarnings": "1892815000",
             "commonStock": "665000",
-            "commonStockSharesOutstanding": "22910560000"
+            "commonStockSharesOutstanding": "22910560000",
+            "reportedDate": "2010-08-12"
         },
         {
             "fiscalDateEnding": "2010-04-30",
@@ -2560,7 +2705,8 @@
             "treasuryStock": "-1473655000",
             "retainedEarnings": "2033776000",
             "commonStock": "663000",
-            "commonStockSharesOutstanding": "23639880000"
+            "commonStockSharesOutstanding": "23639880000",
+            "reportedDate": "2010-05-13"
         },
         {
             "fiscalDateEnding": "2010-01-31",
@@ -2600,7 +2746,8 @@
             "treasuryStock": "-1463268000",
             "retainedEarnings": "1896182000",
             "commonStock": "653000",
-            "commonStockSharesOutstanding": "22976000000"
+            "commonStockSharesOutstanding": "22976000000",
+            "reportedDate": "2010-02-17"
         },
         {
             "fiscalDateEnding": "2009-10-31",
@@ -2640,7 +2787,8 @@
             "treasuryStock": "-1463268000",
             "retainedEarnings": "1765106000",
             "commonStock": "646000",
-            "commonStockSharesOutstanding": "22975240000"
+            "commonStockSharesOutstanding": "22975240000",
+            "reportedDate": "2009-11-05"
         },
         {
             "fiscalDateEnding": "2009-07-31",
@@ -2680,7 +2828,8 @@
             "treasuryStock": "-1463268000",
             "retainedEarnings": "1657529000",
             "commonStock": "638000",
-            "commonStockSharesOutstanding": "21865560000"
+            "commonStockSharesOutstanding": "21865560000",
+            "reportedDate": "2009-08-06"
         },
         {
             "fiscalDateEnding": "2009-04-30",
@@ -2720,7 +2869,8 @@
             "treasuryStock": "-1463268000",
             "retainedEarnings": "1762831000",
             "commonStock": "636000",
-            "commonStockSharesOutstanding": "21692280000"
+            "commonStockSharesOutstanding": "21692280000",
+            "reportedDate": "2009-05-07"
         },
         {
             "fiscalDateEnding": "2009-01-31",
@@ -2760,7 +2910,8 @@
             "treasuryStock": "-1463268000",
             "retainedEarnings": "1964169000",
             "commonStock": "629000",
-            "commonStockSharesOutstanding": "21752280000"
+            "commonStockSharesOutstanding": "21752280000",
+            "reportedDate": "2009-02-10"
         },
         {
             "fiscalDateEnding": "2008-10-31",
@@ -2800,7 +2951,8 @@
             "treasuryStock": "-1463268000",
             "retainedEarnings": "2111834000",
             "commonStock": "629000",
-            "commonStockSharesOutstanding": "22581440000"
+            "commonStockSharesOutstanding": "22581440000",
+            "reportedDate": "2008-11-06"
         },
         {
             "fiscalDateEnding": "2008-07-31",
@@ -2840,7 +2992,8 @@
             "treasuryStock": "-1163528000",
             "retainedEarnings": "2050086000",
             "commonStock": "625000",
-            "commonStockSharesOutstanding": "22216680000"
+            "commonStockSharesOutstanding": "22216680000",
+            "reportedDate": "2008-08-12"
         },
         {
             "fiscalDateEnding": "2008-04-30",
@@ -2880,7 +3033,8 @@
             "treasuryStock": "-1163528000",
             "retainedEarnings": "2171015000",
             "commonStock": "623000",
-            "commonStockSharesOutstanding": "23679560000"
+            "commonStockSharesOutstanding": "23679560000",
+            "reportedDate": "2008-05-08"
         },
         {
             "fiscalDateEnding": "2008-01-31",
@@ -2920,7 +3074,8 @@
             "treasuryStock": "-1039632000",
             "retainedEarnings": "1994210000",
             "commonStock": "619000",
-            "commonStockSharesOutstanding": "22198640000"
+            "commonStockSharesOutstanding": "22198640000",
+            "reportedDate": "2008-02-13"
         },
         {
             "fiscalDateEnding": "2007-10-31",
@@ -2960,7 +3115,8 @@
             "treasuryStock": "-861547000",
             "retainedEarnings": "1737217000",
             "commonStock": "615000",
-            "commonStockSharesOutstanding": "24519400000"
+            "commonStockSharesOutstanding": "24519400000",
+            "reportedDate": "2007-11-08"
         },
         {
             "fiscalDateEnding": "2007-07-31",
@@ -3000,7 +3156,8 @@
             "treasuryStock": "-736506000",
             "retainedEarnings": "1501556000",
             "commonStock": "402000",
-            "commonStockSharesOutstanding": "24153180000"
+            "commonStockSharesOutstanding": "24153180000",
+            "reportedDate": "2007-08-09"
         },
         {
             "fiscalDateEnding": "2007-04-30",
@@ -3040,7 +3197,8 @@
             "treasuryStock": "-612120000",
             "retainedEarnings": "1328824000",
             "commonStock": "393000",
-            "commonStockSharesOutstanding": "23931960000"
+            "commonStockSharesOutstanding": "23931960000",
+            "reportedDate": "2007-05-10"
         },
         {
             "fiscalDateEnding": "2007-01-31",
@@ -3080,7 +3238,8 @@
             "treasuryStock": "-487120000",
             "retainedEarnings": "1196565000",
             "commonStock": "388000",
-            "commonStockSharesOutstanding": "23940000000"
+            "commonStockSharesOutstanding": "23940000000",
+            "reportedDate": "2007-02-13"
         },
         {
             "fiscalDateEnding": "2006-10-31",
@@ -3120,7 +3279,8 @@
             "treasuryStock": "-387120000",
             "retainedEarnings": "926548000",
             "commonStock": "373000",
-            "commonStockSharesOutstanding": "23135340000"
+            "commonStockSharesOutstanding": "23135340000",
+            "reportedDate": "2006-11-09"
         },
         {
             "fiscalDateEnding": "2006-07-31",
@@ -3160,87 +3320,8 @@
             "treasuryStock": "-387120000",
             "retainedEarnings": "927000000",
             "commonStock": "373000",
-            "commonStockSharesOutstanding": "57840000000"
-        },
-        {
-            "fiscalDateEnding": "2006-04-30",
-            "reportedCurrency": "USD",
-            "totalAssets": "2161453000",
-            "totalCurrentAssets": "1722627000",
-            "cashAndCashEquivalentsAtCarryingValue": "487763000",
-            "cashAndShortTermInvestments": "487763000",
-            "inventory": "346366000",
-            "currentNetReceivables": "391270000",
-            "totalNonCurrentAssets": "438826000",
-            "propertyPlantEquipment": "180206000",
-            "accumulatedDepreciationAmortizationPPE": "None",
-            "intangibleAssets": "22989000",
-            "intangibleAssetsExcludingGoodwill": "22989000",
-            "goodwill": "204603000",
-            "investments": "None",
-            "longTermInvestments": "None",
-            "shortTermInvestments": "467290000",
-            "otherCurrentAssets": "29938000",
-            "otherNonCurrentAssets": "None",
-            "totalLiabilities": "552802000",
-            "totalCurrentLiabilities": "534386000",
-            "currentAccountsPayable": "298147000",
-            "deferredRevenue": "None",
-            "currentDebt": "None",
-            "shortTermDebt": "None",
-            "totalNonCurrentLiabilities": "18416000",
-            "capitalLeaseObligations": "None",
-            "longTermDebt": "None",
-            "currentLongTermDebt": "None",
-            "longTermDebtNoncurrent": "None",
-            "shortLongTermDebtTotal": "None",
-            "otherCurrentLiabilities": "229434000",
-            "otherNonCurrentLiabilities": "None",
-            "totalShareholderEquity": "1608651000",
-            "treasuryStock": "-262142000",
-            "retainedEarnings": "965776000",
-            "commonStock": "371000",
-            "commonStockSharesOutstanding": "23422200000"
-        },
-        {
-            "fiscalDateEnding": "2006-01-31",
-            "reportedCurrency": "USD",
-            "totalAssets": "1915299000",
-            "totalCurrentAssets": "1548932000",
-            "cashAndCashEquivalentsAtCarryingValue": "551756000",
-            "cashAndShortTermInvestments": "551756000",
-            "inventory": "254792000",
-            "currentNetReceivables": "318186000",
-            "totalNonCurrentAssets": "366367000",
-            "propertyPlantEquipment": "178152000",
-            "accumulatedDepreciationAmortizationPPE": "None",
-            "intangibleAssets": "160738000",
-            "intangibleAssetsExcludingGoodwill": "160738000",
-            "goodwill": "145317000",
-            "investments": "None",
-            "longTermInvestments": "None",
-            "shortTermInvestments": "398418000",
-            "otherCurrentAssets": "25780000",
-            "otherNonCurrentAssets": "None",
-            "totalLiabilities": "457543000",
-            "totalCurrentLiabilities": "438659000",
-            "currentAccountsPayable": "179395000",
-            "deferredRevenue": "None",
-            "currentDebt": "None",
-            "shortTermDebt": "None",
-            "totalNonCurrentLiabilities": "18884000",
-            "capitalLeaseObligations": "None",
-            "longTermDebt": "None",
-            "currentLongTermDebt": "None",
-            "longTermDebtNoncurrent": "None",
-            "shortLongTermDebtTotal": "None",
-            "otherCurrentLiabilities": "259264000",
-            "otherNonCurrentLiabilities": "None",
-            "totalShareholderEquity": "1457756000",
-            "treasuryStock": "-212142000",
-            "retainedEarnings": "875100000",
-            "commonStock": "180000",
-            "commonStockSharesOutstanding": "22312000000"
+            "commonStockSharesOutstanding": "57840000000",
+            "reportedDate": "2006-08-10"
         }
     ]
 }
