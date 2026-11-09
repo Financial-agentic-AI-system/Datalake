@@ -1,0 +1,71 @@
+{
+  "predictions_file": "..\\datalake\\evaluation\\predictions_r3_debate_log.jsonl",
+  "samples": 190,
+  "without_successful_call": 0,
+  "results": {
+    "1": {
+      "n": 190,
+      "correct": 80,
+      "accuracy": 0.42105263157894735,
+      "majority_baseline": 0.49473684210526314,
+      "true_dist": {
+        "HOLD": 94,
+        "SELL": 35,
+        "BUY": 61
+      },
+      "pred_dist": {
+        "HOLD": 126,
+        "BUY": 59,
+        "SELL": 5
+      },
+      "confusion": {
+        "BUY": {
+          "BUY": 17,
+          "HOLD": 41,
+          "SELL": 3
+        },
+        "HOLD": {
+          "BUY": 29,
+          "HOLD": 63,
+          "SELL": 2
+        },
+        "SELL": {
+          "BUY": 13,
+          "HOLD": 22,
+          "SELL": 0
+        }
+      },
+      "per_class": {
+        "BUY": {
+          "precision": 0.288135593220339,
+          "recall": 0.2786885245901639
+        },
+        "HOLD": {
+          "precision": 0.5,
+          "recall": 0.6702127659574468
+        },
+        "SELL": {
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      },
+      "calibration": [
+        {
+          "bin": "0.0-0.5",
+          "n": 2,
+          "accuracy": 1.0
+        },
+        {
+          "bin": "0.5-0.7",
+          "n": 58,
+          "accuracy": 0.5
+        },
+        {
+          "bin": "0.7-1.0",
+          "n": 130,
+          "accuracy": 0.3769230769230769
+        }
+      ]
+    }
+  }
+}
