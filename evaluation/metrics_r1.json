@@ -1,0 +1,71 @@
+{
+  "predictions_file": "..\\datalake\\evaluation\\predictions_r1.jsonl",
+  "samples": 190,
+  "without_successful_call": 0,
+  "results": {
+    "1": {
+      "n": 190,
+      "correct": 86,
+      "accuracy": 0.45263157894736844,
+      "majority_baseline": 0.49473684210526314,
+      "true_dist": {
+        "HOLD": 94,
+        "SELL": 35,
+        "BUY": 61
+      },
+      "pred_dist": {
+        "HOLD": 132,
+        "BUY": 48,
+        "SELL": 10
+      },
+      "confusion": {
+        "BUY": {
+          "BUY": 15,
+          "HOLD": 41,
+          "SELL": 5
+        },
+        "HOLD": {
+          "BUY": 20,
+          "HOLD": 70,
+          "SELL": 4
+        },
+        "SELL": {
+          "BUY": 13,
+          "HOLD": 21,
+          "SELL": 1
+        }
+      },
+      "per_class": {
+        "BUY": {
+          "precision": 0.3125,
+          "recall": 0.2459016393442623
+        },
+        "HOLD": {
+          "precision": 0.5303030303030303,
+          "recall": 0.7446808510638298
+        },
+        "SELL": {
+          "precision": 0.1,
+          "recall": 0.02857142857142857
+        }
+      },
+      "calibration": [
+        {
+          "bin": "0.0-0.5",
+          "n": 0,
+          "accuracy": null
+        },
+        {
+          "bin": "0.5-0.7",
+          "n": 73,
+          "accuracy": 0.4520547945205479
+        },
+        {
+          "bin": "0.7-1.0",
+          "n": 117,
+          "accuracy": 0.452991452991453
+        }
+      ]
+    }
+  }
+}
