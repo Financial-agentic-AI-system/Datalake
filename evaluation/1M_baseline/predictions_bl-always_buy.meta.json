@@ -1,0 +1,12 @@
+{
+  "created_at": "2026-11-11T03:59:53.247775+00:00",
+  "prompts_hash": "e61c3a6053b7",
+  "baseline": "always_buy",
+  "horizons": [
+    "1M"
+  ],
+  "k": 1.0,
+  "threshold": 0.5,
+  "seed": 0,
+  "n_samples": 190
+}
